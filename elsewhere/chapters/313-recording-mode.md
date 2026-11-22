@@ -125,7 +125,7 @@ lowkeyfrog: did everyone see that. he PUSHED her. off the bell
 kittycatsoup: and then it just went grey and ended
 gr8grape: "held session" what is a held session
 ⚔ satayboy: mods don't know anything. the game ended the stream. not him. he didn't go dark
-⚔ titanium_ii_fluoride: last frame was his hand on the bell. 20:00:58
+⚔ satayboy: last frame was his hand on the bell. 20:00:58
 kopiCdude: recording mode?? he's never recorded anything in his life
 nightowl_kr: hyv's stream is still on. she's on the edge of the gorge
 nightowl_kr: there's no bridge
@@ -338,7 +338,7 @@ He sat there with his eyes shut and listened to it, and counted, and minded. He 
 **The long egg: Ice still, not asleep, very far away and busy · the rim amber now: *IN SESSION · HELD CONTENT · 23:51:08* · his heart *94… 101… 106* in jumps — fighting · *stable*, as if that settled it**
 **EMERGENCY · PRESS AND HOLD: [ *Release unavailable during held content.* ] [ *Your creator is safe.* ] — thirty seconds; nothing; the side of the egg was warm**
 **Gabe at 20:11: "*What's that*." "Held content." "He can't come out." · "*Dec*. DEC—" — the auntie knocked · "Call someone." "He's stable." "He's *locked in a box*." "Yes."**
-**The channel's holding screen: *This creator is in a held session. Recording mode is on… Please don't worry.* · chat: *he pushed her… off the bell* · satayboy: *the game ended the stream. not him* · titanium: *last frame was his hand on the bell. 20:00:58* · *hyv's stream is still on. she's on the edge of the gorge* · the clip: *Don't*, very small — he watched it four times**
+**The channel's holding screen: *This creator is in a held session. Recording mode is on… Please don't worry.* · chat: *he pushed her… off the bell* · satayboy: *the game ended the stream. not him… last frame was his hand on the bell. 20:00:58* · *hyv's stream is still on. she's on the edge of the gorge* · the clip: *Don't*, very small — he watched it four times**
 **✓ Cradle Creator Support: "Your friend's Long Cradle is working normally… Content that requires an uninterrupted session… I'm afraid I can't see that… within the expected range… This is part of the new egg system. Please don't worry." "Okay." — he minded very much**
 **Gabe went back in to tell Kei; his hand on Suzu's head, quickly, the first time ever**
 **Vivian: *I told him… Same answer… I asked for it in writing… I'll be there at eight tomorrow with the folder… Is he all right* · *it says stable* · *That isn't what I asked***
