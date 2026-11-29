@@ -265,7 +265,7 @@ He didn't stop moving. He didn't know how to any more.
 
 [ Drop: Galeward Pinion ]
 
-[ Level up · Lv 29 ]
+[ Level up · Lv 37 ]
 
 He read them walking. The drop came up in his inventory and he took it out with hands that had started to shake: one long flight feather, longer than his arm, grey shading to white at the tip, its quill bound round and round with fine silver wire.
 
@@ -311,7 +311,7 @@ He came out into it on the sixty-eighth evening with his eyes screwed shut and h
 
 [ Ledger · Floor 6 · Day 68
 Floor 5 cleared. Wish: sent below. Drop: kept.
-Lv 29. Points 5. Kept 1. Sent below 4.
+Lv 37. Points 5. Kept 1. Sent below 4.
 Rachael · paid
 Althea · not found below
 Xolalotl · not found below

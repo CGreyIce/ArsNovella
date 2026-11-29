@@ -137,11 +137,19 @@ It fell. It went down in front of him in a long slow fold, the way it had come d
 
 [ Level up · Lv 23 ]
 
+[ Level up · Lv 24 ]
+
+[ Level up · Lv 25 ]
+
+[ Tier trial required to advance · Experience held ]
+
 He read them standing up. He didn't stop moving; he couldn't. He pulled the sword out of its chest, and it came out clean, without a sound, and he walked, round the fountain once, slowly, heel first out of habit though it didn't matter now, round again, his silent arm hanging at his side.
 
 His arm came back on the second circuit.
 
 It came back all at once, the way a dead leg comes back when you've sat on it. The sound first: his sleeve rustling, the shield strap creaking on his shoulder, a drop of something dark hitting the slab by his bare foot with a tiny *pat*. Then the feeling. And the feeling was the grip of those fingers, which he'd been carrying in the envelope, and the bones under them, and he made himself keep walking.
+
+*Trial required.* It could wait. Everything he had was waiting behind one word or another.
 
 He looked at the stair arch on the third circuit.
 
@@ -277,7 +285,7 @@ Four seconds. He'd been about one step short.
 
 [ Ledger · Floor 4 · Day 38
 The Quiet · elite, first kill. Wish: sent below. Drop: kept.
-Lv 23. Points 5. Kept 1. Sent below 4.
+Lv 25. Points 15. Kept 3. Sent below 12.
 Gabe · paid
 Althea · not found below
 Xolalotl · not found below

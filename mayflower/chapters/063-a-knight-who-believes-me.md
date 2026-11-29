@@ -137,8 +137,31 @@ He looked at it for a long time.
 
 Then he put his hand up in the air in front of him, the way you did, and a window came up. And he turned it. Xola hadn't known you could turn them. He took the edge of it with two fingers as though it were paper and turned it round in the air so that it faced across the table, at them.
 
+It was him first. Just him, the way their own windows were them.
+
+[ — · Lv 44 · Tier 3: Sentinel · Knight
+STR 12 · AGI 18 · VIT 25 · INT 4 · SPI 5
+Gear: STR +16 · AGI +18 · VIT +40
+Unique: Onward · Go First ]
+
+Xola read the top line. Then she read it again, because it was wrong.
+
+"*Forty-four*?"
+
+Thea was thirty. The rest of them were twenty-nine. They'd come up behind him for ninety-seven days, and Xola had thought, they'd all thought, without ever once saying it, that behind was where they'd find him: a dash at the strength of somebody's first week, scraping up the floors on stubbornness, a few levels under the four of them, because how could he not be. Chi had caught him in a street. Higu had pinned him to a cart. Thea had dropped on him out of a bell.
+
+He was fifteen levels over every one of them.
+
+"How?" said Higu.
+
+"On my own." He moved one shoulder. "Nobody to split it with. Every kill's all mine." He was looking at the window, not at them. "And it held, on four. From the Quiet to the trial on five. Three weeks of it. Then it all came at once."
+
+Higu was already writing in the margin of her map, small and fast, the way she wrote the count.
+
+Then he moved his fingers, and the window slid, and under him came the Ledger.
+
 [ Ledger · Floor 7 · Day 97
-Lv 33. No change.
+Lv 44. No change.
 Floor 7: not cleared. Bells: 5.
 Althea · not found below
 Xolalotl · not found below
@@ -146,7 +169,7 @@ Gigichi · not found below
 Higu · not found below
 ]
 
-And above that, when he moved his fingers, more. Line after line, going back. Floor six. Floor five. Floor four. Floor three. Every level, every elite, every floor. *Points 5. Kept 1. Sent below 4.* Over and over. *Wish: sent below. Drop: kept.* And under every one, names. *Gabe · paid.* *Rachael · paid.* *Deston · paid.* *Suzuyun · paid.* Names she knew. Names from the league. Names she'd seen on a red wall.
+And above that, when he moved his fingers again, more. Line after line, going back. Floor six. Floor five. Floor four. Floor three. Every level, every elite, every floor. *Points 5. Kept 1. Sent below 4.* Over and over. *Wish: sent below. Drop: kept.* And under every one, names. *Gabe · paid.* *Rachael · paid.* *Deston · paid.* *Suzuyun · paid.* Names she knew. Names from the league. Names she'd seen on a red wall.
 
 And always, at the bottom of every single one, their four.
 
@@ -172,9 +195,11 @@ She reached for the charcoal and wrote on the paper and slid it back across.
 
 "Since my first level. In a field." He wasn't looking at any of them. "A dead one doesn't pay anybody. I worked that out. Enough to keep going up, so the rest keeps going down."
 
-"That's why I could catch you," said Chi. Her voice had gone strange. "On the street. I thought... I thought you were letting me. I thought you were *tired*." She stared at the window. "You're *thirty-three* and you've got the legs of a *ten*."
+"That's why I could catch you," said Chi. Her voice had gone strange. "On the street. I thought... I thought you were letting me. I thought you were *tired*." She stared at the window. "You're *forty-four* and you've got the legs of a *twenty-two*."
 
-"Bit more than a ten," he said. "The boots help."
+"Bit more than a twenty-two," he said. "The boots help."
+
+"Not much more," said Higu, without looking up from her sums. "Gear and all, you're about three-quarters of Chi. Take the gear off and you're not even half."
 
 Thea took the paper back. She wrote one word on it, crossed it out hard, and wrote it again, and pushed it to Higu instead.
 
@@ -270,21 +295,75 @@ Xola stood there with her hands still in his hair. Squiddles patted her wrist.
 
 ***
 
-He stayed the Mayflower.
+He tried to stay the Mayflower.
 
 He said it that afternoon, so there'd be no misunderstanding. They were all in the bakery again, out of the rain at three, which came across the town out of a clear sky exactly when Merle said it would, and stopped ten minutes later exactly when she said it would, so that Chi went and stood in the street in it on purpose with her face up and came back in soaked and smelling slightly less of fish.
 
-"If we clear seven," he said, "mine goes down. Same as always. The wish, and four in five. That doesn't change because of the party. I can't stop it." He looked at Thea. "I don't want to stop it."
+"If we clear seven," he said, "mine goes down. Same as always. The wish, and four in five. That doesn't change because of the party."
 
-Thea wrote something and pushed it across.
+"No," said Higu.
 
-*I didn't ask you to.*
+He looked at her.
 
-"I would have," said Xola.
+She turned her map paper round on the table. The margin was black with her small sums, the way it had been since the morning: his levels, floor by floor, what he'd kept, and what every floor had said when you walked onto it. *Recommended level eighteen*, on four.
 
-"I know you would," he said, and very nearly smiled, and Xola had to look at the oven for a while.
+"You walked onto four at twenty," said Higu, "on your own, with everything you've got on adding up to about an eleven. Every floor since, you've been further under. I kept going." She put her finger on the bottom line. "At one in five, you get to thirty at about half of what thirty's going to want. And there've been two before you. Mother Tallow said. Neither of them got past thirty."
 
-Then Higu got the charcoal out, and Merle sighed and wiped a long patch of the counter clean and floured it for her, so that Higu could draw on it, and Higu drew the tower in the flour.
+At the oven, Merle had gone very still with a tray in her hands.
+
+"A dead one doesn't pay anybody," said Higu. "You said that. In a field. It's a good rule." She pushed the paper across to him. "It's your rule. I just did the sums on it."
+
+He looked at the paper for a long time.
+
+"The points pay people," he said. "Small things. Every level. Somebody's bus. Somebody's..."
+
+"The *wishes* pay people," said Xola. "The big ones. Gabe's ticket. Rachael's bloods. It says so, every floor. *Wish: sent below*, and a name. That's floors, Ice. That's not your points."
+
+"And the small ones..."
+
+"Are *small*." Xola held up one hand, all five fingers, right in front of his face. "Number five. Number five is *you gave away your own legs so somebody's bus would come on time*."
+
+He very nearly smiled. He didn't.
+
+"It's what I said yes to," he said, quieter. "In the field. It asked, and I said yes. If I start keeping them, I'll..." He stopped.
+
+Thea had been reading. Not him: the window, still turned round and hanging over the bread where he'd left it, and the bright *send* under the last line. She'd been reading underneath it for a while with her eyes narrowed, the way she did. She wrote something and pushed it across.
+
+*There's nothing under send.*
+
+He looked at it.
+
+She took it back and wrote under it, slower, pressing hard.
+
+*No rule. No minimum. It never says you have to. Nobody's making you. You just never stopped.*
+
+He read it twice. Xola watched his face do something she'd never once seen it do on a call.
+
+"Tonight I'll stand in front of it," said Chi. She was looking at the table. "Tonight, fine. I'll stand in front of the Hour and you can stand in front of the wheel with the legs of a twenty-two. But I'm not doing it to thirty. I'm not standing in front of you for twenty-three floors because you won't keep your own *points*."
+
+Nobody said anything. The oven ticked.
+
+"The wish goes down," he said at last. "That's the Mayflower. That stays."
+
+"Fine," said Xola.
+
+"And the points..." It was hard for him. Xola watched it be hard: ninety-seven days, every level, a field. "I'll keep them."
+
+"All of them," said Chi.
+
+He breathed out. "All of them."
+
+Thea pulled the paper back one last time, and wrote, and turned it round.
+
+*Five in five.*
+
+And under it, smaller:
+
+*I'm checking.*
+
+"She will," said Higu.
+
+Then Higu turned her sums over, and Merle sighed and wiped a long patch of the counter clean and floured it for her, so that Higu could draw on it, and Higu drew the tower in the flour.
 
 The bell chamber, a square with five dots in a ring. The stair. The clock room, half a turn below, with the great wheel in the middle. He told them about the Hour. How it came down out of the clock face at midnight, every night, tall and brass and jointed, with a blank dial for a face, and walked past you as if you weren't there, and put its long arm to the wheel and pushed, and the whole day went back. How a sword went through it like a doorway. How one bell made it stop for one breath, and that was all one bell could do.
 
@@ -335,8 +414,9 @@ She didn't tease. She didn't say anything at all. She went back inside, very qui
 At eleven they went up the tower.
 
 [ Party Log · Althea's party · Floor 7 · Day 97
-Thea Lv 30 · Xola Lv 29 · Chi Lv 29 · Higu Lv 29 · — Lv 33
+Thea Lv 30 · Xola Lv 29 · Chi Lv 29 · Higu Lv 29 · — Lv 44
 Party: 5 / 5
 Ledger: seen
+Points: five in five
 Plan: the bells at the first stroke · the Hour before the twelfth
 ]

@@ -65,7 +65,7 @@ He learned six by doing the wrong thing first. You didn't walk in the day; by no
 
 He made his camp in a cistern a night and a half east of Deepwell, from the seventieth day: four walls of black glass broken off at waist height round a square of sand, and in the middle a round stone mouth with stones sticking out of its side like steps, going down into a dry pit five metres deep. At the bottom, out of the sun, the air was bearable. He slept there through the white middle of every day with the shield over his face, and made a fire at night out of the dry thorn that grew in the hollows, broken into stems, and cooked what the dunes gave him with the little bitter onions a man on the fifth ring grew in trays of wet sand, no bigger than a thumbnail. He scratched a line on the wall by the place he slept every morning with his sword point, the way he had on four. He read the Ledger, the way you press a bruise.
 
-[ Level up · Lv 30 ]
+[ Level up · Lv 40 ]
 
 He kept one. He sent four. The first four lines said what they'd said every morning for six weeks.
 
@@ -227,9 +227,9 @@ When he came up coughing, the beams were gone. The Prism lay on its side in the 
 
 [ Drop: Prismcloth Hood ]
 
-[ Level up · Lv 32 ]
+[ Level up · Lv 43 ]
 
-[ Level up · Lv 33 ]
+[ Level up · Lv 44 ]
 
 He read them walking out of the water. The hood came up in his inventory and he put it on through the window: pale cloth, very fine, shimmering at the edges like the air over hot glass, and under it the light went from white to something a man could look at. *The light cannot blind you*, said the small line beneath. Somebody up there thought that was funny too.
 
@@ -259,7 +259,7 @@ He slept on the bench with the fire going and the flower by his head. In the mor
 
 [ Ledger · Floor 6 · Day 81
 Floor 6 cleared. Wish: sent below. Drop: kept.
-Lv 33. Points 10. Kept 2. Sent below 8.
+Lv 44. Points 10. Kept 2. Sent below 8.
 Deston · paid
 Althea · not found below
 Xolalotl · not found below

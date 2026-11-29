@@ -177,7 +177,7 @@ He paid his fare out of the little money he had, from Nell for gutting and from 
 
 The window came up on the fifty-ninth morning, while he was standing on the edge of Gullrock looking at the gap.
 
-It had been sitting under everything since the Kiln, *trial required*, every bit of experience since going into it and stopping there, held. On five it had waited a day, as though it wanted him to see the place first.
+It had been sitting under everything since the Quiet, *trial required*, three weeks of experience going into it and stopping there, held: the hounds, the hall, the Kiln. On five it had waited a day, as though it wanted him to see the place first.
 
 [ Tier trial · Sworn Knight · Floor 5 ]
 
@@ -313,7 +313,13 @@ He didn't turn round.
 
 [ Level up · Lv 27 ]
 
-[ — · Lv 27 · Tier 3: Sentinel · Knight ]
+[ Level up · Lv 28 ]
+
+They kept coming. Everything since the Quiet, let go at once: gold, and gold, and gold, like a bell somebody wouldn't stop ringing.
+
+[ Level up · Lv 33 ]
+
+[ — · Lv 33 · Tier 3: Sentinel · Knight ]
 
 And then one more.
 
@@ -353,7 +359,7 @@ Behind him, across the gap, Otta's people were tying a rope to the line.
 
 [ Ledger · Floor 5 · Day 60
 Tier trial passed. Hard.
-Lv 27. Points 10. Kept 2. Sent below 8.
+Lv 33. Points 40. Kept 8. Sent below 32.
 Deston · paid
 Althea · not found below
 Xolalotl · not found below

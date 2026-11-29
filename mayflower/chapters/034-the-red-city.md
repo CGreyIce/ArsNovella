@@ -32,12 +32,12 @@ He checked himself second. That was the other habit.
 
 [ — · Lv 20 · Tier 2: Sworn · Knight
 STR 10 · AGI 9 · VIT 12 · INT 4 · SPI 5
-Gear: STR +2 · AGI +6 · VIT +7
+Gear: STR +8 · AGI +6 · VIT +20
 Unique: Onward ]
 
 There was a dash where his name should have been. There had been since the first morning. He'd stopped seeing it, mostly.
 
-The numbers were the bit he still looked at. They were a joke, if you knew what you were looking at. They were a first-week Knight's numbers with one point a level stuck on top, and the gear line underneath was nearly as big as the line above it. He'd done the sums once, lying on this floor. If you took off everything he was wearing, he'd have been a little over a level eight. He was on floor four. The floor where, according to the one message the tower had ever volunteered, you were meant to turn up at eighteen and in a group.
+The numbers were the bit he still looked at. They were a joke, if you knew what you were looking at. They were a first-week Knight's numbers with one point a level stuck on top, and the gear line underneath was nearly as big as the line above it. He'd done the sums once, lying on this floor. If you took off everything he was wearing, he'd have been about a level five. With all of it on, maybe an eleven. He was on floor four. The floor where, according to the one message the tower had ever volunteered, you were meant to turn up at eighteen and in a group.
 
 *The cloak's doing most of the work*, he thought, as he thought every morning, and sat up.
 

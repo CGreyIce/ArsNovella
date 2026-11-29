@@ -137,12 +137,12 @@ So it had to be tomorrow. Ready or not.
 
 He sat in his room that night and checked everything twice. The sword: plain, chipped, sharp. He'd never found a better one, and he'd stopped looking. The old round shield from Larchwick, with the rivet he'd fixed. The cloak, scorched at the hem from three fights in the hall, still turning teeth. The bell. The ring. The grey boots that made no sound. The candle in its cloth in his breast pocket, which he took out and looked at, and didn't light, and put back.
 
-[ — · Lv 24 · Tier 2: Sworn · Knight
-STR 10 · AGI 10 · VIT 15 · INT 4 · SPI 5
-Gear: STR +2 · AGI +10 · VIT +7
+[ — · Lv 25 · Tier 2: Sworn · Knight · Experience held
+STR 10 · AGI 10 · VIT 16 · INT 4 · SPI 5
+Gear: STR +8 · AGI +12 · VIT +26
 Unique: Onward ]
 
-Still a joke. Still the gear doing most of the work. He'd been keeping one in every five for fifty-six days, and he could see every one of those points in the VIT line, because VIT was what got him up the stairs. He'd thought about keeping all five, once, before the Quiet. He hadn't. He was glad. If he'd kept them, he'd have been a little stronger tonight, and a little less what he'd said yes to, and he wasn't sure he'd have been able to tell the difference afterwards.
+Still a joke. Still the gear doing most of the work. And nineteen days without a level. The trials on four had come up a week after the Quiet, and every one of them was a night of standing still: a door till dawn, a watch on the fountain, a house to wait in. He couldn't stand still for a night. He'd closed the window. Everything he'd killed since sat behind the word *held*, waiting for five. He'd been keeping one in every five for fifty-six days, and he could see every one of those points in the VIT line, because VIT was what got him up the stairs. He'd thought about keeping all five, once, before the Quiet. He hadn't. He was glad. If he'd kept them, he'd have been a little stronger tonight, and a little less what he'd said yes to, and he wasn't sure he'd have been able to tell the difference afterwards.
 
 "Tomorrow," he whispered to the light.
 
@@ -232,8 +232,6 @@ He didn't stop moving.
 
 [ Drop: Kiln-plate Bracers ]
 
-[ Level up · Lv 25 ]
-
 [ Tier trial required to advance · Experience held ]
 
 He read them walking. He'd pulled the sword out of the dead heart, which came out with a sound like a spade out of wet ground, and he was walking, because if he stopped he wouldn't get up again. He could feel the size of what was in the envelope. He'd never carried anything like it. It was sitting just behind him, all of it, the whole of the fire, the arm on the shield, every bit of the last two minutes, waiting, like a wave that had come up the beach and stopped just behind his heels and was holding there, very patiently, for him to turn round.
@@ -280,7 +278,7 @@ He started up the stair, with one hand on the wall.
 
 [ Ledger · Floor 4 · Day 57
 Floor 4 cleared. Wish: waiting. Drop: kept.
-Lv 25. Points 5. Waiting.
+Lv 25. Experience held.
 Althea · not found below
 Xolalotl · not found below
 Gigichi · not found below

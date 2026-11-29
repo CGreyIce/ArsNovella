@@ -312,7 +312,7 @@ He let his breath out. He scratched the fourteenth line in the plaster beside th
 The light said nothing. Below him the clock went *tock*, and *tock*, toward midnight.
 
 [ Ledger · Floor 7 · Day 95
-Lv 33. No change.
+Lv 44. No change.
 Floor 7: not cleared. Bells: 5.
 Althea · not found below
 Xolalotl · not found below

@@ -289,18 +289,45 @@ He looked at her for a while, across the clock room. At the thin red thread, sti
 
 Higu came and sat down next to him against the wheel, and got the map out, and wrote something in it in the moonlight. Xola came and rained on him. Thea didn't get up, because she couldn't; she just turned her head against the wall and looked at him across the room, and he looked back, and that was all.
 
-His window came up after a while. Chi saw him look at it. She saw his hand move in the air: the thing he always did, she understood now, every time, after every floor and every level, alone, for ninety-seven days. *Keep one. Send four.* The wish, and the points, going down.
+His window came up after a while. Chi saw him look at it, and saw his hand go up into the air: the thing he always did, she understood now, every time, after every floor and every level, alone, for ninety-seven days. It went to the wish first, and the wish went down, and she let it. Then it went on, past the wish, to the bright *send* under the points, without him even looking.
 
-Nobody stopped him. Nobody tried.
+Chi was across the clock room before she'd decided to be. She got his wrist.
 
-Chi's own windows came up a moment later, with a gold feeling going through her like a bell.
+He looked at her hand. Then at her.
+
+"Habit," he said.
+
+"I know," said Chi. "Five in five."
+
+He let his hand come down. Then it just stayed there, in the air over the window, and Chi could feel him not knowing what to do with it. Ninety-seven days, and he'd never once had to decide where they went.
+
+"Where do they go?" he said.
+
+"AGI," said Chi. "All five. So next time I have to actually *try*."
+
+"VIT," said Higu, from the wheel.
+
+"*Everything*," said Xola.
+
+Thea, against the wall, held up one hand with all five fingers spread, and didn't say anything, because she couldn't.
+
+He put them in AGI. His window was still half turned toward Chi, the way he'd turned it in the bakery, so she saw it go in: the second number changing by more than one for the first time since a field on floor one.
+
+[ — · Lv 45 · Tier 3: Sentinel · Knight · Experience held
+STR 12 · AGI 23 · VIT 25 · INT 4 · SPI 5 ]
+
+"Huh," he said, very quietly, looking at it. Like a man who'd found money in an old coat.
+
+Chi let go of his wrist.
+
+Her own windows came up a moment later, with a gold feeling going through her like a bell.
 
 [ Level up · Lv 30 ]
 
 [ Level up · Lv 31 ]
 
 [ Party Log · Althea's party · Floor 7 · Day 97
-Thea Lv 32 · Xola Lv 31 · Chi Lv 31 · Higu Lv 31 · — Lv 35
+Thea Lv 32 · Xola Lv 31 · Chi Lv 31 · Higu Lv 31 · — Lv 45 (held)
 Cleared: Floor 7 · five Players
 The Hour · struck
 ]
