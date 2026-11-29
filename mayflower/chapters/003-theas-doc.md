@@ -59,7 +59,7 @@ She put the phone face down on the desk. On the other end of the call, Xola had 
 
 "You're not."
 
-"No," Thea agreed. She looked at the window. The sun was all the way up now, white and early the way Perth did it in summer, and a magpie on the power line outside was doing the long, liquid warble they did in the mornings, like water being poured from a great height. "No. I'm writing it down. *Recordings: gaps.*"
+"No," Thea agreed. She looked at the window. The sun was all the way up now, white and early the way Sydney did it in summer, and a magpie on the power line outside was doing the long, liquid warble they did in the mornings, like water being poured from a great height. "No. I'm writing it down. *Recordings: gaps.*"
 
 "Okay," said Xola softly. "Okay. Write it down."
 
@@ -265,7 +265,7 @@ Xola was there. Xola was always there, in the corner of the screen, in her ear. 
 
 On Wednesday she couldn't stand the doc any more, so she went for a walk.
 
-She didn't go far. She went down the stairs of her building and out the front and round the block, in the heat, in the middle of the afternoon when the sea breeze came in off the water and everyone in Perth called it the Doctor, as if it had come to make a house call. It cooled the street by a few degrees and lifted the dust and made the last of the jacaranda flowers in the gutters skitter along like small purple insects. She walked round the block twice. It didn't help.
+She didn't go far. She went down the stairs of her building and out the front and round the block, in the heat, in the middle of the afternoon when the nor'easter came in off the water, the sea breeze everyone in Sydney waited for on hot days as if it owed them money. It cooled the street by a few degrees and lifted the dust and made the last of the jacaranda flowers in the gutters skitter along like small purple insects. She walked round the block twice. It didn't help.
 
 She'd known him for years. That was the thing she kept arriving at, walking. Years. She'd met him through Xola when she was eighteen, and then he'd just been there, the way weather was there: in calls, in chat, in her messages at two in the morning when she couldn't sleep, sending her a clip of a bot walking into a wall. She'd sung for him. She'd never sung for anyone. She'd never once thought of herself as someone who sang for people, and she'd sung for him most nights for a year, half to herself, while he played, and he'd always gone quiet and never said a thing about it.
 

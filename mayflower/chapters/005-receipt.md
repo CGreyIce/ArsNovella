@@ -189,7 +189,7 @@ She put the photo into three plant-identification apps and a search engine. Two 
 
 *Epigaea repens.* Trailing arbutus.
 
-She read everything. That was what she did, when something didn't make sense: she read until it did. She sat at the desk with the fan going round and the Doctor not yet in and read about a small, low, creeping plant that grew on the floors of old woods on the other side of the world.
+She read everything. That was what she did, when something didn't make sense: she read until it did. She sat at the desk with the fan going round and the sea breeze not yet in and read about a small, low, creeping plant that grew on the floors of old woods on the other side of the world.
 
 It was an evergreen. It crept along the ground in long trailing stems with little hairs on them, and its leaves were leathery and oval and stayed green all winter under the snow. It flowered in early spring, sometimes before the snow had gone, the very first thing in the woods, in little clusters of waxy five-petalled flowers, white flushed pink, with a scent people wrote about as though they were in love with it. It liked to hide. It grew under dead leaves, so low and so covered over that the old writers all said the same thing about finding it: that you had to get down on your knees and brush the leaves away with your hands.
 
@@ -209,7 +209,7 @@ She sat back.
 
 "I'm here."
 
-"It doesn't grow here. It doesn't grow anywhere near here. It doesn't grow in Perth, or Melbourne, or Singapore, or anywhere any of them live. It grows in North American woods in the snow. It flowers in *spring*. In *their* spring. It's November there, Xola. It's going into winter. It shouldn't be flowering *anywhere* on Earth right now. It's the wrong country and the wrong side of the world and the wrong season." Her voice had gone up. She pulled it back down. "And it dies if you move it. That's the thing. It's famous for it. It dies if you dig it up and move it somewhere else."
+"It doesn't grow here. It doesn't grow anywhere near here. It doesn't grow in Sydney, or Perth, or Melbourne, or Singapore, or anywhere any of them live. It grows in North American woods in the snow. It flowers in *spring*. In *their* spring. It's November there, Xola. It's going into winter. It shouldn't be flowering *anywhere* on Earth right now. It's the wrong country and the wrong side of the world and the wrong season." Her voice had gone up. She pulled it back down. "And it dies if you move it. That's the thing. It's famous for it. It dies if you dig it up and move it somewhere else."
 
 "So they're all dying," said Xola slowly. "Because they've been moved."
 
@@ -263,11 +263,11 @@ Then she sat and looked at it.
 
 The pins were all over the place. Singapore had a cluster. Melbourne had one. There was one in Malaysia, two more in Australia she hadn't known about until someone mentioned them in passing, one in Indonesia. It looked like nothing. It looked like a map of where their friends lived, which was what it was.
 
-But there were no pins in Perth.
+But there were no pins in Sydney.
 
-She checked. She went through the whole list. Nobody in Perth had found a flower. Nobody in Perth had had a lottery win, or a phone call from a specialist, or a sudden morning when a whole year's failing made sense.
+She checked. She went through the whole list. Nobody in Sydney had found a flower. Nobody in Sydney had had a lottery win, or a phone call from a specialist, or a sudden morning when a whole year's failing made sense.
 
-Nobody in Perth was in the group of people this was happening to, because the only people she knew in Perth who'd known him were her, and Chi, and Higu.
+Nobody in Sydney was in the group of people this was happening to, because the only person in Sydney who'd known him was her. Perth was empty too. In Perth there were only Chi and Higu.
 
 She put her finger on the screen, on the empty space where the city was, as if she could press a pin into it by hand.
 
@@ -305,7 +305,7 @@ Nothing. Bare brick and bare bitumen and a crisp packet. She'd thought, for a se
 
 "Just us."
 
-The Doctor came in at last, as she sat there. It came through the window in a long cool breath off the sea, lifting the corner of the exam notes on the floor, moving the hot air in the room around until it was almost bearable. Outside, on the power line, a magpie was sitting with its head on one side, looking at nothing, and on the road below the window the last of the jacaranda flowers went skittering along the gutter, purple and brown, going nowhere.
+The sea breeze came in at last, as she sat there. It came through the window in a long cool breath off the sea, lifting the corner of the exam notes on the floor, moving the hot air in the room around until it was almost bearable. Outside, on the power line, a magpie was sitting with its head on one side, looking at nothing, and on the road below the window the last of the jacaranda flowers went skittering along the gutter, purple and brown, going nowhere.
 
 Somewhere on the other side of the world, under snow that hadn't fallen yet, there were woods where the real ones grew. Where they belonged. Where you could kneel down and brush the leaves away and find them.
 
@@ -316,5 +316,5 @@ FLOWERS: Gabe's wallet · Suzu's doormat · Rachael's windowsill · Deston's des
 Trailing arbutus. Mayflower. Hides under dead leaves. Comes up before spring. Dies if you move it.
 Wrong country, wrong season, wrong side of the world.
 Every one next to a good thing. Receipts.
-Perth: none.
+Sydney: none. Perth: none.
 ]

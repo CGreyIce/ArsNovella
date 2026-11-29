@@ -57,7 +57,7 @@ She did go to bed, eventually. She lay there with the fan going round and the wi
 
 She didn't cry. She was too tired. She lay there and looked at the ceiling until the window went grey and the magpies started up.
 
-Saturday was day seven. She didn't know that it mattered. Nothing about it looked different. It was hot, and then hotter, and the Doctor came in late and didn't do much when it got there. Suzu posted something in the big group in the afternoon, and she read it without reading it and scrolled on. Somebody else posted a photo in the evening. She was on the floor with her laptop by then, and didn't look.
+Saturday was day seven. She didn't know that it mattered. Nothing about it looked different. It was hot, and then hotter, and the sea breeze came in late and didn't do much when it got there. Suzu posted something in the big group in the afternoon, and she read it without reading it and scrolled on. Somebody else posted a photo in the evening. She was on the floor with her laptop by then, and didn't look.
 
 She slept, finally, on Saturday night. Properly, for the first time in a week, like falling down a well. When she opened her eyes again it was nearly ten on Sunday and the light was white and hot across the bed, and her phone, face down on the pillow, was buzzing itself in small circles.
 
@@ -67,7 +67,7 @@ She turned it over. The big group had eighty-four new messages.
 
 It was Gabe.
 
-He'd posted a photo at a quarter past nine, his time. It was a lottery ticket, held flat on a kitchen bench. Under it, a single message:
+He'd posted a photo at a quarter past nine. It was a lottery ticket, held flat on a kitchen bench. Under it, a single message:
 
 [ The big group
 Gabe: uhhhhhhhh
@@ -212,7 +212,7 @@ Deston: genuinely might have been
 
 Thea put it in the column. *Deston. Day 10. Morning. "it felt easy."*
 
-And then she sat looking at the column for a long time, with the fan turning and the Doctor not yet in and the street outside quiet with heat, because there was something about it she didn't like, and it wasn't the mornings.
+And then she sat looking at the column for a long time, with the fan turning and the sea breeze not yet in and the street outside quiet with heat, because there was something about it she didn't like, and it wasn't the mornings.
 
 It was the people.
 

@@ -38,7 +38,7 @@ Somebody had chosen them. Somebody who knew exactly what each of these people wa
 
 She started with Gabe again, because Gabe had been kind once and she was a coward and she knew he'd be kind twice.
 
-She messaged first this time. She asked if he had ten minutes, and he said *for you? always*, and she didn't know what she'd done to deserve that from someone who didn't know why they liked her. She called him at seven in the evening, which was ten in Melbourne. He sounded tired, and happy, and slightly overwhelmed, like someone who'd been on the phone to banks and lawyers and family for four days.
+She messaged first this time. She asked if he had ten minutes, and he said *for you? always*, and she didn't know what she'd done to deserve that from someone who didn't know why they liked her. She called him at seven in the evening, Melbourne and Sydney on the same clock for once. He sounded tired, and happy, and slightly overwhelmed, like someone who'd been on the phone to banks and lawyers and family for four days.
 
 "I just wanted to say congratulations," she said. "Properly. Not in the group."
 
@@ -177,7 +177,7 @@ She didn't know what with. That was the part she couldn't stop thinking about, o
 
 Thea opened her mouth, and shut it again, and put her face in her hands, and laughed into them, helplessly, the way she'd laughed at a man narrating his own failure in a nature-documentary voice two years ago, until it turned into something else, and Xola let it.
 
-The noodles came. They were left outside her door. She ate them sitting on the floor, with the box in her lap and the window open and Xola on video for the first time all week, propped against the laptop, eating her own dinner in Singapore at the same hour, under the same clock, in different light.
+The noodles came. They were left outside her door. She ate them sitting on the floor, with the box in her lap and the window open and Xola on video for the first time all week, propped against the laptop, eating her own dinner in Singapore three hours behind, in the past, as Xola put it, where nothing had happened yet.
 
 Afterwards, with the box empty on the carpet and the video still running, Xola went quiet in a way Thea had learned to wait for.
 
@@ -294,7 +294,7 @@ She didn't write back. She saved the messages to the doc instead, under a headin
 
 Then she opened the map again.
 
-It was still the same map. Pins all over the world, and none in Perth. She looked at the empty space where the city was, and thought about the four of them, the only four people who remembered him, and how nothing had happened to any of them, not one flower, not one lucky morning. Everything for everyone he knew. Nothing for the people who knew he was gone.
+It was still the same map. Pins all over the world, and none in Sydney. She looked at the empty space where the city was, and thought about the four of them, the only four people who remembered him, and how nothing had happened to any of them, not one flower, not one lucky morning. Everything for everyone he knew. Nothing for the people who knew he was gone.
 
 *Maybe it can't*, she thought, quite suddenly, and sat up.
 

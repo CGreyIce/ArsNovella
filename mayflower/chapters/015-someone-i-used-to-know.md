@@ -204,7 +204,7 @@ Higu's face went still. "Are you okay?"
 
 Higu listened to all of it without saying anything, the way she always did. She didn't try to make it better. Chi loved her for that more than she'd ever said.
 
-"I'm going to meet Xola tomorrow," said Higu, when she'd finished. "At the building. In the morning. I'm going to bring her coffee and look at the lane with her."
+"I'm going to meet Xola tomorrow," said Higu, when she'd finished. "At the airport. In the afternoon. I'm going to bring her coffee. And then she wants to go and look at a lane in Sydney, and I think I'm going with her."
 
 "Why?" said Chi. It came out harder than she meant it. "Why are you going? You don't remember her either."
 

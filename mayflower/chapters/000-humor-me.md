@@ -9,7 +9,7 @@ Later, when nobody else remembered him, Thea tried to find the exact moment she 
 
 She went through all seven nights more times than she could count. She went through them the way she went through everything, looking for the one line that didn't fit, and she always ended up back at the start: a Sunday evening in November with the window open, the heat not yet gone out of the day, and the little sound her laptop made when somebody she hadn't heard from in a long time said hello.
 
-It was ten past eight. Perth was doing the thing it did at the start of summer, where the sun went down and nothing else did. The jacarandas on her street had nearly finished, and the last of the purple lay in the gutters and on the roofs of parked cars, going brown at the edges. Her desk had a stack of notes on it for an exam she was not, at that moment, studying for. She had a cold drink sweating a ring into the top page, and a stream she'd stopped watching ten minutes ago was still talking to itself in another tab.
+It was ten past ten. Sydney was doing the thing it did at the start of summer, where the sun went down and the heat didn't. The jacarandas on her street had nearly finished, and the last of the purple lay in the gutters and on the roofs of parked cars, going brown at the edges. Her desk had a stack of notes on it for an exam she was not, at that moment, studying for. She had a cold drink sweating a ring into the top page, and a stream she'd stopped watching ten minutes ago was still talking to itself in another tab.
 
 The sound came again. She clicked over.
 
@@ -19,6 +19,8 @@ Ice: you free tonight? like 9
 ]
 
 She looked at it for longer than two lines deserved.
+
+Nine was his nine: Malacca's, and Singapore's, and Perth's, which were all the same clock. It made it midnight hers. Three hours. In the old days he'd have written *your midnight*, like a joke only the two of them were in on.
 
 Then she scrolled up, which she knew was a mistake while she was doing it. The thread above was mostly her. A clip she'd sent him in August with three crying-laughing faces under it. A long message in June about a song she'd been learning, with a voice memo attached that had never been opened, as far as she could tell. *you alive?* in April, and under that, from him, *lol yeah. just busy. sorry*. Then nothing for months, from either of them, because at some point she'd decided that if he wanted to talk he knew where she was. She'd been very mature about it. She'd been mature about it for half a year.
 
@@ -99,7 +101,7 @@ Thea let out a long breath at the fan.
 
 He'd made a server for it that afternoon. That was the first thing she noticed and the first thing she didn't think about. It had one text channel, which was empty, and one voice channel, called **the lobby**. The server itself was called **humor me**, all in lower case, with no icon. Five members. Somebody had clearly spent about forty seconds on it and considered that a job well done.
 
-She joined at two minutes past nine. Ice and Xola were already in.
+She joined at two minutes past nine, his time. Two minutes past midnight, hers. Ice and Xola were already in.
 
 "*Thea*," said Ice.
 
@@ -299,7 +301,7 @@ Then he said, "Did anyone *else* see that? Chi was SO good on that one. Did ever
 
 ***
 
-It was nearly midnight when they stopped.
+It was nearly midnight when they stopped. For Thea it was nearly three.
 
 They hadn't meant to go that long. Nobody had meant to go at all, and then it had been ten, and then eleven, and they'd been halfway along a cliff to something Ice swore was close, and it was easier to keep walking than to be the one who said they were tired. When they did stop, it was because Higu said, gently, "I have to be up," and everyone realised they'd been waiting for somebody to say it.
 
@@ -349,7 +351,7 @@ Tonight he went first. She noticed, and she thought nothing of it. She said good
 
 "Night," said Chi, also to the room.
 
-Thea lay in bed afterwards with the fan going round and the window open and the smell of somebody's wet driveway coming in, and thought about the island, and the long gold light in the wood, and his voice getting smaller up a sandy slope ahead of her.
+Thea lay in bed afterwards with the fan going round and the window open and the smell of the street finally cooling coming in, and thought about the island, and the long gold light in the wood, and his voice getting smaller up a sandy slope ahead of her.
 
 She didn't think, that first night, about how carefully he'd said *seven*.
 

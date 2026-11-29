@@ -245,13 +245,17 @@ She'd known since Sunday morning she was going to. She'd known, really, since th
 
 Thea's last entry in the doc had been about a photo of bins. *That's MY BINS.* Xola knew where Thea's bins were, more or less, because she'd sent three parcels to the building they belonged to since Thea moved there, and written its address on every one in purple pen. She'd never seen it. She'd seen the corner of Thea's room on camera: the desk, the ceiling fan, the edge of an open window and a tree outside that was purple for a few weeks a year. That was all. It was enough.
 
-There was a flight on Wednesday morning, a little after nine, landing in the early afternoon. Five hours and a bit, the same clock both ends. She looked at the price and didn't let herself think about it. She told the people who needed telling that she was going to visit a friend in Perth for a while, which was true, and that she didn't know for how long, which was also true, and that she was fine, which wasn't. Nobody asked who the friend was. She was glad. She didn't know what she'd have said.
+The door was in Sydney. She'd had Sydney open in another tab since Sunday: eight hours, three hours ahead, Thea's future. But she couldn't go through it alone, not without leaving nobody behind who knew any of them had existed, and she couldn't ask two people to walk away from the whole world on a video call with their cameras off and their voices small. You didn't ask that on a call. You asked it in a room. And she had never once been in a room with either of them. She'd never been in a room with anyone from any of it, except him.
+
+So: Perth first.
+
+There was a flight on Wednesday morning, a little after nine, landing in the early afternoon. Five hours and a bit, the same clock both ends. She looked at the price and didn't let herself think about it. She told the people who needed telling that she was going to visit friends in Perth, and then a friend in Sydney, for a while, which was true, and that she didn't know for how long, which was also true, and that she was fine, which wasn't. Nobody asked who the friend was. She was glad. She didn't know what she'd have said.
 
 She messaged Higu.
 
 [ Messages · Higu
 Xola: i'm coming to perth. tomorrow
-Xola: thea's building. the lane in her last entry
+Xola: to see you two. then sydney. thea's building, the lane in her last entry
 Higu: ok
 Higu: what will you do when you find the door
 Xola: look at it
@@ -263,7 +267,7 @@ Higu: yes you do
 Xola looked at that for a long time.
 
 [ Messages · Higu
-Higu: i'll meet you there. thursday morning? i'll bring coffee
+Higu: i'll meet you at the airport. i'll bring coffee
 Xola: you don't have to
 Higu: i know
 Higu: i believe me, remember
@@ -272,7 +276,7 @@ Higu: i believe me, remember
 Then she messaged Chi.
 
 [ Messages · Chi
-Xola: i'm flying to perth tomorrow. to look
+Xola: i'm flying to perth tomorrow. to see you and gu. then sydney. to look
 Xola: you don't have to do anything
 Xola: i mean that. you don't owe anybody anything
 ]

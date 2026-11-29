@@ -21,7 +21,7 @@ She'd let go before she'd decided to.
 
 "I know."
 
-"*You're* going to kill *me*? You walked through a *door*, Thea! In a *bin lane*! On a *phone call*! I heard you go! I heard the *hum*, and then you *left the call*, and I sat there, I sat there with my phone, and I called Chi and she said *who's Thea*, and I called Higu and she said *who*..." Xola pulled back far enough to look at her. Her face was wet and blotched and absolutely furious, her violet eyes with their little pink stars in them, the feathery gills behind her ears standing straight out like a cat's tail. "Ten days. *Ten days*, Thea. I had to *fly to Perth*."
+"*You're* going to kill *me*? You walked through a *door*, Thea! In a *bin lane*! On a *phone call*! I heard you go! I heard the *hum*, and then you *left the call*, and I sat there, I sat there with my phone, and I called Chi and she said *who's Thea*, and I called Higu and she said *who*..." Xola pulled back far enough to look at her. Her face was wet and blotched and absolutely furious, her violet eyes with their little pink stars in them, the feathery gills behind her ears standing straight out like a cat's tail. "Ten days. *Ten days*, Thea. I had to *fly to Perth*. And then to *Sydney*."
 
 "I told you not to come."
 
@@ -103,7 +103,7 @@ Chi was a little way off, on one knee by the cracked stone, where the ram had kn
 
 It was Higu who told her what it had cost. Of course it was. Higu always said the thing nobody else wanted to.
 
-They were sitting in the grass, the four of them, though Chi was still a little apart, in the starlight with the stones round them like people who'd come to watch. Thea had asked: *how*. And Xola had started to tell her, and got as far as Perth, and the lane, and the door still standing there, warm, with the flowers at its foot, and then stopped, and looked at Higu.
+They were sitting in the grass, the four of them, though Chi was still a little apart, in the starlight with the stones round them like people who'd come to watch. Thea had asked: *how*. And Xola had started to tell her, and got as far as Perth, and Sydney, and the lane, and the door still standing there, warm, with the flowers at its foot, and then stopped, and looked at Higu.
 
 "We came through together," said Higu. "The three of us. Holding hands." She said it simply, like reading off the map. "Nobody was with us."
 

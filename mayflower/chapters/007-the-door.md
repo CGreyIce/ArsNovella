@@ -9,13 +9,13 @@ The search on Friday night gave her gardening pages from Massachusetts and a for
 
 She read the man in Ohio's post twice. He'd tried everything. He'd dug up a clump from a friend's woods, with a spade, with a great ball of its own earth around it, and carried it home in a box like a cake, and planted it in the exact shade under the exact kind of tree. It had flowered once, the next spring. Then it had died. He'd tried again, and it had died again. *It just won't live anywhere it didn't choose*, he wrote. *I've made my peace with it.*
 
-There was nothing from Perth. Nothing from anywhere south of the equator. Nothing from anywhere at all in the last year, except people in snowy places counting the days until it came up.
+There was nothing from Sydney. Nothing from anywhere south of the equator. Nothing from anywhere at all in the last year, except people in snowy places counting the days until it came up.
 
 She closed the laptop at three and slept on top of the covers in her clothes and dreamed about the island: walking somewhere at night, the sea on her left, the voices of the others going small behind her, and nobody in front.
 
 ***
 
-Saturday was hot. Properly hot, the first real one of the summer, the kind that came off the roads in waves and made the air above the roofs wobble like water. The Doctor didn't come in at all. By eleven the fan was just moving the heat around the room, and Thea had moved her laptop to the floor, which was very slightly cooler than the chair, and was lying on her stomach in front of it with a wet cloth on the back of her neck.
+Saturday was hot. Properly hot, the first real one of the summer, the kind that came off the roads in waves and made the air above the roofs wobble like water. The sea breeze didn't come in at all. By eleven the fan was just moving the heat around the room, and Thea had moved her laptop to the floor, which was very slightly cooler than the chair, and was lying on her stomach in front of it with a wet cloth on the back of her neck.
 
 "You look like a crime scene," said Xola, on video.
 
@@ -25,7 +25,7 @@ Saturday was hot. Properly hot, the first real one of the summer, the kind that 
 
 "Both," said Thea.
 
-She'd decided, somewhere around dawn, that if the flowers weren't on the internet then they were on the other internet: the small, local one, where people posted photos of things they'd found and asked strangers what they were. Bugs. Spiders. Rashes, sometimes, horribly. Plants. Every city had a dozen of those groups, full of people who knew everything about one thing and were thrilled to be asked. Perth had more than a dozen.
+She'd decided, somewhere around dawn, that if the flowers weren't on the internet then they were on the other internet: the small, local one, where people posted photos of things they'd found and asked strangers what they were. Bugs. Spiders. Rashes, sometimes, horribly. Plants. Every city had a dozen of those groups, full of people who knew everything about one thing and were thrilled to be asked. Sydney had more than a dozen.
 
 She joined all of them. She scrolled through all of them. She went back through days of other people's weeds and wildflowers and mystery mushrooms, looking for pink and white bells and leathery leaves.
 
@@ -43,7 +43,7 @@ Thea stopped scrolling.
 
 "To where?"
 
-"To you, babe. Obviously. Singapore to Perth. It's five hours. It's the same time zone, it's barely even travelling. It's like going to the shops but with a sandwich." Xola was looking very hard at something off-camera. "There's one on Tuesday that's not too bad. And one on Wednesday."
+"To you, babe. Obviously. Singapore to Sydney. It's eight hours. It's three hours ahead, so it's basically time travel, babe, I'd arrive in your future. It's like going to the shops but with a sandwich." Xola was looking very hard at something off-camera. "There's one on Tuesday that's not too bad. And one on Wednesday."
 
 "Why are you looking at flights?"
 
@@ -99,9 +99,9 @@ Thea turned the laptop round so the camera could see the screen. She pointed at 
 
 ***
 
-There were no pins in Perth. That was what she kept coming back to, as she sat on the floor with the laptop in front of her and her heart going so hard she could feel it in her throat.
+There were no pins in Sydney. That was what she kept coming back to, as she sat on the floor with the laptop in front of her and her heart going so hard she could feel it in her throat.
 
-There was no gift here. Nobody in this city had won anything, or been cured of anything, or woken up to find a whole year's failing made sense. She'd checked. She'd been checking for days. The only people in Perth who'd known him were her, and Chi, and Higu, and none of them had got anything, because they remembered.
+There was no gift here. Nobody in this city had won anything, or been cured of anything, or woken up to find a whole year's failing made sense. She'd checked. She'd been checking for days. The only person in Sydney who'd known him was her, and the only ones in Perth were Chi and Higu, and none of them had got anything, because they remembered.
 
 So this flower wasn't a receipt.
 
@@ -163,7 +163,7 @@ Thea leaned on the fire door. It gave, with its long metal groan, and the night 
 
 The bin bay was behind the building, a strip of bitumen between the back wall and the blank brick side of the old place next door. There was a loading bay at one end with a roller door that never opened, and at the other end a gate onto the lane. A security light over the fire door, with a cloud of moths turning round it. The bins in their row, green and red, with the building's number stencilled on every lid. The smell of the bins, in the heat, and over it, from someone's balcony upstairs, the sweet heavy smell of jasmine.
 
-And under that, very faintly, something else. Something she didn't know. Cool and clean and sweet, like nothing that should grow in a Perth summer.
+And under that, very faintly, something else. Something she didn't know. Cool and clean and sweet, like nothing that should grow in a Sydney summer.
 
 She walked down the row of bins.
 
@@ -281,7 +281,7 @@ She pulled the door open the rest of the way, and stepped over the flowers, care
 
 [ Thea's doc · Day 14
 11:31 p.m.
-Perth: one flower. No gift. Growing, not dying.
+Sydney: one flower. No gift. Growing, not dying.
 Behind MY building.
 Going to look.
 X on call.

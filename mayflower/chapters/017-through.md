@@ -7,7 +7,7 @@ date: 2026-11-29
 
 Higu streamed for the last time on a Monday, which she never did.
 
-She hadn't told anyone why. She'd put it on her schedule that afternoon, *a quiet one, just hanging out*, and people came anyway, the way they always came, the regulars and the lurkers and the ones who only ever said hello and goodbye. The white butterflies drifted across the bottom of her screen. Her model blinked its slow, half-lidded blink. Outside her window, the city was doing its evening: a bus, a car alarm going and stopping, the sky over the rooftops going from gold to orange to the soft, deep blue it went in summer just after the sun had gone.
+She hadn't told anyone why. She'd put it on her schedule that afternoon, *a quiet one, just hanging out*, and people came anyway, the way they always came, the regulars and the lurkers and the ones who only ever said hello and goodbye. The white butterflies drifted across the bottom of her screen. Her model blinked its slow, half-lidded blink. She was streaming from the room two streets from Thea's, off her laptop, which was all her model had ever needed. Outside the window, Thea's city was doing its evening: a bus, a car alarm going and stopping, the sky over the rooftops going from gold to orange to the soft, deep blue it went in summer just after the sun had gone.
 
 She didn't play anything much. She talked. She read chat out, the way she always read chat out. Someone had got a new kitten and wanted to tell her its name. Someone had finished their exams. Someone asked if she was okay, because she seemed quiet, and she said she was always quiet, which was true, and that she was fine, which wasn't, quite, and chat sent the little pink heart a lot of times and she let it.
 
@@ -133,7 +133,7 @@ She thought about that. She thought about how she hadn't turned round on the sta
 
 Higu's alarm went at a quarter to five. She'd set it for that because she hadn't trusted herself to wake up, and then she'd woken at half past four anyway and lain on the floor looking at the ceiling, waiting for it.
 
-Outside, the sky was already going pale. Perth in December got light early; the sun would be up by ten past five, and the heat not long after. For now the air coming in through the open window was cool and grey and smelled of dry grass and dew, and from the jacaranda outside and every tree up and down the street, the magpies had started.
+Outside, the sky was already going pale. Sydney in December got light early; the sun would be up by twenty to six, and the heat not long after. For now the air coming in through the open window was cool and grey and smelled of dry grass and dew, and from the jacaranda outside and every tree up and down the street, the magpies had started.
 
 That was the sound Higu would remember, after. Not the door. Not the hum. The magpies. That long, liquid, warbling song they did at first light, rising and falling, a whole street of them calling to each other from the trees, as though somebody had poured water into a glass very slowly and made it sing. She'd heard it every summer morning of her life. She lay on Thea's floor and listened to it with her eyes shut and tried to keep every bit of it.
 
@@ -187,7 +187,7 @@ Chi took her phone out of her pocket and looked at it. Higu saw the time on the 
 
 "Whoever's with you keeps you," said Higu.
 
-Nobody answered. They all knew. They'd all done whatever they were going to do about it, in the five days. Higu didn't know what the other two had done. She hadn't asked, and they hadn't asked her. She'd done the stream. She'd written the notebook. She'd called the people who needed calling and said things she'd known they'd forget, and then she'd sat in her flat for a long time afterwards, very still, holding on, the way she held on to everything.
+Nobody answered. They all knew. They'd all done whatever they were going to do about it, in the five days. Higu didn't know what the other two had done. She hadn't asked, and they hadn't asked her. She'd done the stream. She'd written the notebook. She'd called the people who needed calling and said things she'd known they'd forget, and then she'd sat in that room two streets away for a long time afterwards, very still, holding on, the way she held on to everything.
 
 There was nobody else in the lane. There'd be nobody on the call.
 

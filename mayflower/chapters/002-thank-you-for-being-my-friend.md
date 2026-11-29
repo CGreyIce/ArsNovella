@@ -314,7 +314,7 @@ Xola lay on her bed in the dark and looked at the ceiling and didn't say anythin
 
 She'd done it before. She could do it again. She lay very still and held on.
 
-The sky in her window went from black to dark blue to grey. Somewhere a bird started up, the first one, the one that always sounded like it was asking a question. In Perth, she knew, the sun had come up nearly two hours ago already; Thea's sun always came up before hers, on the very same clock. They were in the same hour and different light. Xola had always thought that was nice. She'd told Ice once, years ago, and he'd said it was the most Xola thing anyone had ever said, and she'd decided to take it as a compliment.
+The sky in her window went from black to dark blue to grey. Somewhere a bird started up, the first one, the one that always sounded like it was asking a question. In Sydney, she knew, the sun had been up for more than an hour already. Thea lived three hours in the future. Her sun came up while Xola's sky was still black, and her day was always further along, as if she'd gone on ahead to check that everything was all right. Xola had always thought that was nice. She'd told Ice once, years ago, and he'd said it was the most Xola thing anyone had ever said, and she'd decided to take it as a compliment.
 
 At ten past seven, her phone buzzed against the pillow.
 

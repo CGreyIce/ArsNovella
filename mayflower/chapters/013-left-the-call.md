@@ -21,7 +21,7 @@ Xola looked at it.
 
 "Thea," she said, to the call. "Babe."
 
-There was only one circle in the voice channel now, and it was hers. The lobby. His lobby, in his server, that nobody had made. She'd been the last one in it with Thea for two weeks of nights, the two of them lying in the dark in two different countries on the same clock, saying nothing for ten minutes at a time. Now there was only her.
+There was only one circle in the voice channel now, and it was hers. The lobby. His lobby, in his server, that nobody had made. She'd been the last one in it with Thea for two weeks of nights, the two of them lying in the dark in two different countries three hours apart, saying nothing for ten minutes at a time. Now there was only her.
 
 She pressed the button to call Thea back.
 
@@ -45,11 +45,11 @@ That had been Thea's line, a week ago, about the gifts. Four people in the whole
 
 Xola had been on the call.
 
-She'd been on the call, alone. Chi and Higu hadn't. Chi and Higu had been asleep, or doing whatever they did on a Saturday night in Perth, nowhere near a lane behind a building with a door in it.
+She'd been on the call, alone. Chi and Higu hadn't. Chi and Higu had been doing whatever they did on a Saturday night in Perth, four thousand kilometres from a lane behind a building with a door in it.
 
 She got up off the floor so fast her knee hit the desk, and didn't feel it, and rang Higu.
 
-It was eleven forty-four. Higu answered on the second ring, which meant she'd been awake, which Higu usually was. "Xola? Hey. Is everything..."
+It was eight forty-four, her time; nearly midnight in Thea's lane. Higu answered on the second ring, which meant her phone had been in her hand. "Xola? Hey. Is everything..."
 
 "Thea's gone," said Xola. "She went through a door. Higu, she went through a door, I heard it, I heard the hum, it was the *same hum*, she..."
 
@@ -79,7 +79,7 @@ Xola sat down on the edge of her bed.
 
 "Yes."
 
-Higu breathed out, very slowly, on the other end of the line. Xola could hear her room: a fan, a car going past outside, the faint, far-off sound of the city on a Saturday. Perth was the same clock as here. It was the same minute in both rooms. Thea's sun came up before hers. Thea's sun had come up this morning, and Thea had been under it.
+Higu breathed out, very slowly, on the other end of the line. Xola could hear her room: a fan, a car going past outside, the faint, far-off sound of the city on a Saturday. Perth was the same clock as here. It was the same minute in both rooms. Thea was three hours ahead of both of them; Thea's sun always came up first. It had come up this morning, and Thea had been under it.
 
 "I don't remember anyone," said Higu quietly. "I'm sorry. I'm trying. There's nothing there."
 
@@ -91,7 +91,7 @@ Higu breathed out, very slowly, on the other end of the line. Xola could hear he
 
 ***
 
-Chi came into the call at ten to twelve and said, "What," the way she said it when somebody woke her up, except she hadn't been asleep either; Xola could hear a screen in her voice.
+Chi came into the call at ten to nine and said, "What," the way she said it when somebody interrupted her; Xola could hear a screen in her voice.
 
 Higu told her. She did it well, Higu, calm and in order, the way she read a map. Xola had called. Someone was gone. Like Ice. A door.
 
@@ -109,7 +109,7 @@ Chi didn't say anything for a while.
 
 Xola pressed the heel of her hand into her eye until she saw colours.
 
-She wanted to say *you said her name on the last night*. She wanted to say *you stood behind her in the dark and told her you were right behind her, I heard you, I put my hand over my mouth*. She wanted to say *you spent six months not speaking to her, and one week learning to, and now you don't even get to have done that*. She didn't say any of it, because it was midnight and Chi's voice had gone small in the way it never did, and because she knew, the way you know a step is missing in the dark, that if she started she wouldn't be able to stop.
+She wanted to say *you said her name on the last night*. She wanted to say *you stood behind her in the dark and told her you were right behind her, I heard you, I put my hand over my mouth*. She wanted to say *you spent six months not speaking to her, and one week learning to, and now you don't even get to have done that*. She didn't say any of it, because it was Saturday night and Chi's voice had gone small in the way it never did, and because she knew, the way you know a step is missing in the dark, that if she started she wouldn't be able to stop.
 
 "Okay," she said instead. "Okay. Four. You've got four. I've got five. I'm not going to fight you about it tonight."
 
@@ -119,7 +119,7 @@ She wanted to say *you said her name on the last night*. She wanted to say *you 
 
 Chi stopped.
 
-"I'm sorry," said Chi, after a second, in a different voice. "I'm sorry, Xola. I don't... I believe you believe it. I'm just. I can't. Not at midnight."
+"I'm sorry," said Chi, after a second, in a different voice. "I'm sorry, Xola. I don't... I believe you believe it. I'm just. I can't. Not tonight."
 
 "I know."
 
@@ -169,7 +169,7 @@ The ceiling didn't say anything. She hadn't expected it to.
 
 The doc was still there.
 
-She'd been afraid to look. She went to it at a quarter past twelve with her heart going like she'd run up stairs, in the list of things *shared with me*, and it was there, near the top, where it had been every night for two weeks, under the title Thea had typed on the first morning and never changed.
+She'd been afraid to look. She went to it at a quarter past nine with her heart going like she'd run up stairs, in the list of things *shared with me*, and it was there, near the top, where it had been every night for two weeks, under the title Thea had typed on the first morning and never changed.
 
 The little line next to it that said who owned it was blank.
 
@@ -177,7 +177,7 @@ Not *unknown*. Blank. The document existed. It had been written by somebody. It 
 
 She scrolled to the bottom.
 
-The last entry had been typed at eleven thirty-one. It was short. It said what a stranger had posted in a Perth plant group that evening, *anyone know what this is? growing behind my building*, and that the bins in the photo were Thea's bins, and that it was the same flower, and that it matched no gift on the map. Then: *Going to look.* Then two more words.
+The last entry had been typed at eleven thirty-one. It was short. It said what a stranger had posted in a Sydney plant group that evening, *anyone know what this is? growing behind my building*, and that the bins in the photo were Thea's bins, and that it was the same flower, and that it matched no gift on the map. Then: *Going to look.* Then two more words.
 
 *X on call.*
 
@@ -197,7 +197,7 @@ She hadn't, the first time. Two weeks ago, with Ice, she'd lain on her bed with 
 
 There was nobody on the call.
 
-She cried on her floor with the laptop on her knees until she couldn't, and then she sat with her head back against the mattress and her eyes shut and the doc open, and the city outside her window going quiet the way it did at two in the morning, and somewhere a motorbike, and somewhere a dog.
+She cried on her floor with the laptop on her knees until she couldn't, and then she sat with her head back against the mattress and her eyes shut and the doc open, and the city outside her window going quiet the way it did after midnight, and somewhere a motorbike, and somewhere a dog.
 
 "Babe," she said once, to nobody. "I would've come. You idiot. I would've *come*."
 
@@ -205,7 +205,7 @@ She cried on her floor with the laptop on her knees until she couldn't, and then
 
 At half past one she looked up flights.
 
-She didn't decide to. She was on her floor with her face stiff from crying, and then she was on a booking site with the laptop on her knees, putting in *Singapore* and *Perth* and *tomorrow* with her hands moving faster than her head. There was one at a little after nine. There were seats. Her thumb was on the trackpad over the button.
+She didn't decide to. She was on her floor with her face stiff from crying, and then she was on a booking site with the laptop on her knees, putting in *Singapore* and *Sydney* and *tomorrow* with her hands moving faster than her head. There was one at a little after nine. There were seats. Her thumb was on the trackpad over the button.
 
 She didn't press it.
 
@@ -217,7 +217,7 @@ And there'd be nobody on the call.
 
 She sat very still with that.
 
-Two of them had gone through, now. Ice and Thea. Four people had kept Ice, and one had kept Thea, and the one was her. If she went through a door on her own in a lane in Perth tomorrow afternoon, there'd be nobody left anywhere who knew either of them had ever existed. Not one person on the whole earth. Gabe would go on thinking he'd always wanted a brother. Chi would go on having four people in her memory of a walk with five. Higu would go on being kind about a name she'd never heard, gently, forever, and never know there'd been anything to be kind about.
+Two of them had gone through, now. Ice and Thea. Four people had kept Ice, and one had kept Thea, and the one was her. If she went through a door on her own in a lane in Sydney tomorrow night, there'd be nobody left anywhere who knew either of them had ever existed. Not one person on the whole earth. Gabe would go on thinking he'd always wanted a brother. Chi would go on having four people in her memory of a walk with five. Higu would go on being kind about a name she'd never heard, gently, forever, and never know there'd been anything to be kind about.
 
 And the doc would sit in a list somewhere, owned by nobody, read by nobody, with *Us: nothing* at the end of every day.
 
@@ -231,7 +231,7 @@ She closed the booking site. She didn't close it all the way; she left it in a t
 
 At some point she must have slept, because she woke up on the floor with a crick in her neck and the light in the room gone grey, and the first bird going, the one that always sounded like it was asking a question.
 
-It was ten to seven. In Perth the sun had been up for nearly two hours.
+It was ten to seven. In Sydney it was ten to ten, and the sun had been up for hours over a lane with a door in it.
 
 She lay there. She thought about getting up. She thought about the doc, and what Thea would do, and she knew what Thea would do, because she'd watched her do it for two weeks: *okay. I'm going to start writing it down.*
 

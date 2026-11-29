@@ -47,7 +47,7 @@ It was small and warm and made of the same pale stone as the door, and it felt, 
 
 And on the bench, growing out of the stone, there was a flower.
 
-Thea saw it before anyone else did. She saw it because she'd been looking for it, without knowing she was looking, from the moment the door opened. It was low, so low it was almost lying down: a short trailing stem across the stone, hairy and brown, with a few leathery oval leaves on it, dark green, and at the end, in a little cluster, the flowers. Five small petals each, waxy and white and flushed pink at the centre. Brown now, at the edges. Curling. But alive. And when she knelt down beside the bench, so that her face was close to it, her ribs catching hard under the bandage, she could smell it: sweet and faint and clean, like nothing that had ever grown in Perth.
+Thea saw it before anyone else did. She saw it because she'd been looking for it, without knowing she was looking, from the moment the door opened. It was low, so low it was almost lying down: a short trailing stem across the stone, hairy and brown, with a few leathery oval leaves on it, dark green, and at the end, in a little cluster, the flowers. Five small petals each, waxy and white and flushed pink at the centre. Brown now, at the edges. Curling. But alive. And when she knelt down beside the bench, so that her face was close to it, her ribs catching hard under the bandage, she could smell it: sweet and faint and clean, like nothing that had ever grown in Sydney.
 
 You had to kneel, to find a mayflower. She'd read that, a lifetime ago, at her desk at three in the morning. *It hides under the dead leaves. You have to get down on your knees and brush them away.*
 
@@ -73,7 +73,7 @@ Then she got up, and sat down on the floor by the fire, and said: "Okay. Everyon
 
 ***
 
-She did it the way she did everything: in order, from the beginning, the doc in her head laid out line by line, the way she'd laid it out on her laptop at three in the morning in a flat in Perth for two weeks while the city went into summer outside. The others sat round the fire. Higu had her map on her knees and the stub of charcoal in her fingers and was writing in the margin as Thea talked. Chi sat with her back against the bench, right under the flower, and didn't look at it. Xola sat close enough to Thea that their knees touched, with Squiddles in her lap.
+She did it the way she did everything: in order, from the beginning, the doc in her head laid out line by line, the way she'd laid it out on her laptop at three in the morning in a flat in Sydney for two weeks while the city went into summer outside. The others sat round the fire. Higu had her map on her knees and the stub of charcoal in her fingers and was writing in the margin as Thea talked. Chi sat with her back against the bench, right under the flower, and didn't look at it. Xola sat close enough to Thea that their knees touched, with Squiddles in her lap.
 
 "One," said Thea. "He knew."
 

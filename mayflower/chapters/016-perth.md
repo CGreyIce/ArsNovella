@@ -1,19 +1,53 @@
 ---
 number: 16
-title: Perth
+title: Arrivals
 volume: 1
 date: 2026-11-29
 ---
 
 The heat was the wrong kind.
 
-That was the first thing Xola noticed, stepping out of the airport on Wednesday afternoon with her bag over her shoulder and her eyes screwed up against the light. She'd been ready for heat. She'd lived in it her whole life. But Singapore's heat was wet, a warm towel laid over everything, and this was something else: dry and hard and white, coming straight down out of a sky so huge and so blue and so empty that it looked painted. There was no storm sitting low on anything. There was nothing sitting on anything. The light went all the way to the ground and bounced back up into your face.
+That was the first thing Xola noticed, coming out into the arrivals hall at Perth on Wednesday afternoon with her bag over her shoulder and her eyes screwed up against the light through the glass. She'd been ready for heat. She'd lived in it her whole life. But Singapore's heat was wet, a warm towel laid over everything, and this was something else: dry and hard and white, coming straight down out of a sky so huge and so blue and so empty that it looked painted. There was no storm sitting low on anything. There was nothing sitting on anything. The light went all the way to the ground and bounced back up into your face.
 
-*Thea's sun,* she thought. *That's what it looks like.*
+She had met exactly one person from all of it, in her whole life, in a room, with a face. One. He was the reason she was standing here.
+
+They were waiting by the doors.
+
+She knew them at once, which was stupid, because she'd never seen them. She'd known their voices for years: on calls at three in the morning, in the lobby, on a yellow walkie-talkie on a mountain going *over*. She'd never once seen their faces, and they'd never seen hers, and none of that mattered in the end, because one of them was holding a cardboard tray with three coffees in it, and the other one was standing a little behind her with her arms folded tight across her chest, and Xola would have known that pair anywhere on earth.
+
+"Xola," said Higu. It was her voice. It was coming out of a person.
+
+"Hi," said Xola. "Hi. Hello. This is *so* weird."
+
+"Very weird," Higu agreed, and held out a coffee.
+
+Chi didn't say anything for a moment. She looked at Xola, all of her, the way you'd look at someone you'd been told a lot about and had decided not to believe. Then she unfolded one arm.
+
+"You came," she said. "On a plane. For someone I don't remember."
+
+"For someone you don't remember," said Xola. "Yes."
+
+Chi looked at her a moment longer, and nodded once, as though something had been confirmed.
+
+"Okay," she said. "Then I'll come and look."
+
+They sat in a café by the river for two hours, at a table in the corner that Higu had picked because it was quiet, and Xola told them all of it again. On a call it had been a case, with exhibits. In a room it was different. In a room she could put her hands flat on the table and they could see them shake. She could look at Chi when she said *you were together*, and Chi could look back at her, and neither of them had a camera to turn off. Higu wrote in her notebook. Chi drank her coffee and said almost nothing, and didn't leave.
+
+Higu had already found the flights. Of course she had. Three seats, Perth to Sydney, first thing in the morning.
+
+"To look," said Chi, when Xola looked at her. "That's all I'm saying. I'm coming to look."
+
+***
+
+Sydney's heat was a third kind.
+
+They came down into it in the late afternoon, three hours later on the clock than they'd left, and it was thick and close and soft, smelling of salt and cut grass and buses, under a sky that was blue too but a gentler blue, hazy at the edges, with cloud piling up out over the sea.
+
+*Thea's sun,* Xola thought. *That's what it looks like.*
 
 She'd seen it on camera for two years, the corner of it, coming through the edge of Thea's window. She'd never thought about what it would be like to stand under.
 
-The car took her the long way, or what felt like it, along wide roads with too much sky over them, past low buildings and car parks and big pale trees with peeling bark. Then the city, briefly, tall glass catching the sun. Then smaller streets, older ones, houses with tin roofs and verandas and little front gardens gone brown and crisp at the edges. Her driver talked about the cricket. She said *mm* in the right places and watched the street names go past.
+The car took them the long way, or what felt like it, along wide roads past low buildings and car parks and big pale trees with peeling bark. Then the city, briefly, tall glass catching the sun. Then smaller streets, older ones, rows of narrow houses with tin roofs and iron-lace verandas and little front gardens gone brown and crisp at the edges. The driver talked about the cricket. Xola said *mm* in the right places and watched the street names go past.
 
 Thea's street had jacarandas.
 
@@ -21,7 +55,13 @@ They were nearly done. The last of the purple lay in the gutters and on the roof
 
 The building was halfway along: a small, old, three-storey block of flats in pale brick, squeezed in among the houses, with a narrow front path and a row of letterboxes by the door. One of them had a number Xola had written on three parcels in purple pen. It had no name on it. The little slot where a name card went was empty.
 
-She stood on the path with her hand on the letterbox and breathed until she could do the next thing.
+Chi didn't get out of the car.
+
+"Not today," she said, to the window, when Higu looked at her. "I'm not going in there today. I can't walk into her room when I don't even..." She stopped. "Tomorrow."
+
+Higu had booked a room two streets away. Of course she had. "Nine," she said to Xola through the open window. "We'll be here at nine."
+
+The car pulled away. Xola stood on the path with her hand on the letterbox and breathed until she could do the next thing.
 
 ***
 
@@ -41,7 +81,7 @@ He looked at her for a moment. Whatever he saw in her face, he didn't argue with
 
 "Well," said Col. "No harm looking, I suppose."
 
-He took her up. The stairwell was narrow and cool and smelled of dust and someone's cooking, and their footsteps went up it in the hollow, close way that footsteps did in stairwells, and halfway up Xola had to stop and put her hand on the rail, because she knew this sound. She'd heard it through her headphones, ten nights ago, at eleven thirty-five, sitting on her bedroom floor in Singapore. Thea's feet on these stairs. Going down.
+He took her up. The stairwell was narrow and cool and smelled of dust and someone's cooking, and their footsteps went up it in the hollow, close way that footsteps did in stairwells, and halfway up Xola had to stop and put her hand on the rail, because she knew this sound. She'd heard it through her headphones five nights ago, at twenty-five to nine her time, sitting on her bedroom floor in Singapore. Thea's feet on these stairs. Going down.
 
 "You right?" said Col.
 
@@ -81,7 +121,7 @@ Xola clicked on the map.
 
 Thea had built it the way she built everything, neatly and all at once. Pins. A little flower icon on each one. One in Melbourne, *Gabe, lotto, Day 8*. A cluster in Singapore, *Rachael, bloods, Day 9*, *Deston, desk, Day 10*, *Suzu, ???*. Others, spread around the edges of the region, with names Xola knew from the big group and short notes beside them. Each pin had a date. Each pin was a morning.
 
-And one more, all on its own, in a different colour. Red, not green. In Perth. On the lane behind this building.
+And one more, all on its own, in a different colour. Red, not green. In Sydney. On the lane behind this building.
 
 *matches nothing*, the note on it said.
 
@@ -99,7 +139,7 @@ At its foot, out of the crack where the wall met the bitumen, there were flowers
 
 Xola walked up to it slowly. She'd known it would be there. She'd known since Sunday morning. It didn't help at all.
 
-There were eleven of them, small clusters on low, trailing stems with leathery oval leaves, the petals waxy and white and flushed with pink at the edges, like something carved out of soap. Every picture of them she'd seen in the doc had been wilting by the second day, curling brown at the edges, because they couldn't live anywhere they hadn't grown. These weren't. These were perfect. They were growing out of a crack in a lane in Perth in December, with the sun on them like a hammer, and they were fresh and open and alive, and they smelled, when she crouched down, faintly and impossibly sweet.
+There were eleven of them, small clusters on low, trailing stems with leathery oval leaves, the petals waxy and white and flushed with pink at the edges, like something carved out of soap. Every picture of them she'd seen in the doc had been wilting by the second day, curling brown at the edges, because they couldn't live anywhere they hadn't grown. These weren't. These were perfect. They were growing out of a crack in a lane in Sydney in December, with the sun on them like a hammer, and they were fresh and open and alive, and they smelled, when she crouched down, faintly and impossibly sweet.
 
 She put out her hand and laid it flat on the door.
 
@@ -127,7 +167,7 @@ She slept in Thea's bed, because there wasn't anywhere else to sleep and because
 
 At some point after midnight the building started to tick.
 
-It was the walls, cooling, letting go of the day's heat a little at a time, the old brick and the tin roof and the stairs. *Tick. Tick.* A small, settling sound, like a house thinking. Xola lay in the dark and listened to it, and thought that Thea must have heard this every single night of the summer, lying exactly here, and never once thought about it, because it was just her house making its noise. Ten nights ago she'd heard it for the last time. Then she'd gone down the stairs.
+It was the walls, cooling, letting go of the day's heat a little at a time, the old brick and the tin roof and the stairs. *Tick. Tick.* A small, settling sound, like a house thinking. Xola lay in the dark and listened to it, and thought that Thea must have heard this every single night of the summer, lying exactly here, and never once thought about it, because it was just her house making its noise. Five nights ago she'd heard it for the last time. Then she'd gone down the stairs.
 
 Xola cried for a while, quietly, into Thea's pillow. Then she slept.
 
@@ -243,7 +283,7 @@ Higu didn't say anything. She just reached out, without looking, and took hold o
 
 Not yet. That was the answer, in the end. Not that day, and not the next.
 
-It wasn't fear, exactly. Or it was, but it wasn't only that. It was that they were standing in a lane looking at the end of their lives, and you couldn't just walk through the end of your life on a Thursday morning with a cold coffee in your hand. There were things you had to do first. They didn't say what. Xola didn't ask, and nobody asked her.
+It wasn't fear, exactly. Or it was, but it wasn't only that. It was that they were standing in a lane looking at the end of their lives, and you couldn't just walk through the end of your life on a Friday morning with a cold coffee in your hand. There were things you had to do first. They didn't say what. Xola didn't ask, and nobody asked her.
 
 She spent the days in Thea's flat. She wrote messages to the people who needed telling, long ones, and read them over, and knew that by next week they'd be messages from no one, to someone who wouldn't remember getting them, and sent them anyway. She read the whole doc again from the top. She charged Thea's laptop every night and left it open on the map. She put the exam notes on the desk, and then felt stupid, and put them back on the floor where Thea had left them. She went down to the lane every evening at sunset and sat on the crate. She didn't open the door again.
 
