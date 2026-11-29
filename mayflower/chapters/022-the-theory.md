@@ -239,7 +239,7 @@ Left on the bench: 4 notches
 
 On the night four people slept in a loft above a cookhouse at the bottom of a crooked street, three floors above them, in a place with no sky, Ice sat down on a step.
 
-It wasn't a stair. It was what was left of one, a run of broken stone going up the side of a building that had fallen down a very long time ago, in a city nobody lived in. There was no sky on this floor. There was only a dark that went up and up and didn't stop, and a cold grey light that came from nowhere he'd been able to find. The thing he'd killed three days ago was still lying where it fell, at the bottom of the street, getting smaller. On this floor, the dead stayed.
+It wasn't a stair. It was what was left of one, a run of broken stone going up the side of a building that had fallen down a very long time ago, in a city nobody lived in. There was no sky on this floor. There was only a red dusk that never finished, coming from no sun he'd ever been able to find, over a city carved into the walls of a canyon. The thing he'd killed three days ago was still lying where it fell, at the bottom of the street, getting smaller. On this floor, the dead stayed.
 
 He'd bound his ribs with a strip of his shirt. It wasn't helping. He didn't look at it.
 
