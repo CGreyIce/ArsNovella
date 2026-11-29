@@ -9,6 +9,10 @@ A third novel, Live from Elsewhere (elsewhere/ -> docs/elsewhere/), is hidden on
 deeper: Voyager's "Slow reveal" tag opens a sign-in box (checked by hash in reader.js),
 and Elsewhere's "LitRPG" tag links back. Set ARS_ELSEWHERE=0 to build without it.
 
+The Life of a Mayflower (mayflower/ -> docs/mayflower/) is Voyager's split-off. Voyager's
+"Tower climbing" tag opens a code box that takes a phrase (checked by hash in reader.js), and
+the Mayflower page's own "Tower climbing" tag links back. Set ARS_MAYFLOWER=0 to build without it.
+
 A fourth, private shelf is sealed: sealed/ holds only AES-GCM ciphertext (made outside this
 repo by bpl-novel/tools/seal.py) and builds to docs/summit/, a lock page that decrypts in the
 browser with a passphrase. The Fisherman page's "by CGreyIce" byline is the door.
@@ -42,6 +46,7 @@ SRC = ROOT / "src"
 SITE = "https://cgreyice.github.io/ArsNovella/"
 OUT = Path(os.environ["ARS_OUT"]) if os.environ.get("ARS_OUT") else ROOT / "docs"
 ELSEWHERE_ON = os.environ.get("ARS_ELSEWHERE", "1") == "1"
+MAYFLOWER_ON = os.environ.get("ARS_MAYFLOWER", "1") == "1"
 SEALED = Path(os.environ["ARS_SEALED"]) if os.environ.get("ARS_SEALED") else ROOT / "sealed"
 SUMMIT_ON = (SEALED / "shelf.json").exists()
 FONTS = ("https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400"
@@ -347,6 +352,9 @@ def tag_item(t, cfg):
     if kind == "signin":
         return (f'<li class="has-btn"><button type="button" class="tag-btn" data-signin '
                 f'data-href="{esc(href)}" aria-expanded="false">{esc(t)}</button></li>')
+    if kind == "phrase":
+        return (f'<li class="has-btn"><button type="button" class="tag-btn" data-phrase '
+                f'data-href="{esc(href)}" aria-expanded="false">{esc(t)}</button></li>')
     if kind == "link":
         return f'<li class="has-btn"><a class="tag-btn" href="{esc(href)}">{esc(t)}</a></li>'
     return f'<li>{esc(t)}</li>'
@@ -372,6 +380,15 @@ CODE_BOX = """<div class="code-box" data-code-box hidden>
       </div>"""
 
 
+PHRASE_BOX = """<div class="code-box" data-phrase-box hidden>
+        <form class="code-form" data-phrase-form autocomplete="off" novalidate>
+          <label><span class="sr">Code</span><input name="code" maxlength="60" placeholder="Enter code" spellcheck="false" autocapitalize="off" autocorrect="off"></label>
+          <button type="submit" class="btn">Enter</button>
+        </form>
+        <p class="code-msg" data-phrase-msg aria-live="polite"></p>
+      </div>"""
+
+
 def cover_html():
     """The cover image if src/cover.jpg exists, else the drawn SVG placeholder."""
     if (SRC / "cover.jpg").exists():
@@ -387,6 +404,7 @@ def series_page(novel, chapters, cfg):
     tags = "".join(tag_item(t, cfg) for t in novel["tags"])
     has_secret = any(k == "secret" for k, _ in cfg.get("tag_links", {}).values())
     has_signin = any(k == "signin" for k, _ in cfg.get("tag_links", {}).values())
+    has_phrase = any(k == "phrase" for k, _ in cfg.get("tag_links", {}).values())
     vols = {}
     for c in chapters:
         vols.setdefault(str(c["volume"]), []).append(c)
@@ -427,7 +445,7 @@ def series_page(novel, chapters, cfg):
       </div>
       <div class="synopsis">{synopsis}</div>
       <ul class="tags" aria-label="Tags">{tags}</ul>
-      {CODE_BOX if has_secret else ""}{SIGNIN_BOX if has_signin else ""}
+      {CODE_BOX if has_secret else ""}{SIGNIN_BOX if has_signin else ""}{PHRASE_BOX if has_phrase else ""}
     </div>
   </section>
   <section class="chapters" id="chapters">
@@ -492,15 +510,69 @@ def elsewhere_cover():
 </svg>"""
 
 
+def mayflower_cover():
+    """Drawn cover for The Life of a Mayflower: a plain white door standing on its own at
+    night, light coming out round its edges, and mayflowers (trailing arbutus) growing low at
+    its foot through the dead leaves and the last of the snow."""
+    def flower(x, y, r=2.3):
+        petals = "".join(
+            f'<circle cx="{x + r * 1.05 * math.cos(math.radians(a)):.1f}" cy="{y + r * 1.05 * math.sin(math.radians(a)):.1f}" r="{r:.1f}"/>'
+            for a in range(-90, 270, 72))
+        return f'<g fill="#fbe9f0">{petals}</g><circle cx="{x}" cy="{y}" r="{r * 0.55:.1f}" fill="#e98fb0"/>'
+    vine = "M40 336 C 70 322, 92 340, 118 318 S 166 330, 186 316 S 236 334, 262 322"
+    leaves = "".join(f'<ellipse cx="{x}" cy="{y}" rx="7" ry="3.4" transform="rotate({a} {x} {y})"/>' for x, y, a in
+                     ((52, 330, -20), (74, 328, 25), (96, 334, -10), (112, 322, 30), (134, 326, -25), (158, 322, 15),
+                      (176, 318, -30), (198, 324, 20), (222, 330, -15), (246, 326, 25)))
+    dead = "".join(f'<ellipse cx="{x}" cy="{y}" rx="8" ry="3" transform="rotate({a} {x} {y})"/>' for x, y, a in
+                   ((30, 342, 10), (88, 346, -30), (150, 340, 40), (206, 346, -12), (270, 340, 28), (120, 350, 5)))
+    flowers = "".join(flower(x, y, r) for x, y, r in
+                      ((64, 322, 2.4), (84, 330, 2), (104, 318, 2.6), (124, 314, 2.2), (142, 320, 2.4), (164, 312, 2.6),
+                       (182, 310, 2.2), (190, 320, 1.8), (212, 318, 2.4), (232, 324, 2.2), (252, 316, 2)))
+    snow = "".join(f'<circle cx="{x}" cy="{y}" r="{r}"/>' for x, y, r in
+                   ((22, 330, 1.4), (58, 340, 1.1), (138, 344, 1.3), (176, 338, 1), (240, 342, 1.4), (284, 332, 1.2)))
+    stars = "".join(f'<circle cx="{x}" cy="{y}" r="{r}"/>' for x, y, r in
+                    ((30, 40, 1.1), (70, 92, 0.8), (104, 28, 1), (200, 48, 1.2), (238, 110, 0.9), (270, 36, 1),
+                     (46, 168, 0.8), (256, 186, 1), (88, 210, 0.7), (214, 150, 0.7), (150, 64, 0.9)))
+    return f"""<svg class="cover-art" viewBox="0 0 300 420" role="img" aria-label="Cover: a plain white door standing alone at night with light at its edges, and small pink-white mayflowers growing at its foot through dead leaves and snow">
+  <defs>
+    <linearGradient id="msky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#07060f"/><stop offset=".68" stop-color="#211a33"/><stop offset="1" stop-color="#120e1c"/></linearGradient>
+    <linearGradient id="mground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16121f"/><stop offset="1" stop-color="#07060b"/></linearGradient>
+    <radialGradient id="mglow"><stop offset="0" stop-color="#fff6fa" stop-opacity=".55"/><stop offset="1" stop-color="#fff6fa" stop-opacity="0"/></radialGradient>
+    <linearGradient id="mspill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3f8" stop-opacity=".32"/><stop offset="1" stop-color="#fff3f8" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="300" height="420" fill="url(#msky)"/>
+  <g fill="#eeeaf6" opacity=".8">{stars}</g>
+  <rect y="300" width="300" height="120" fill="url(#mground)"/>
+  <ellipse cx="150" cy="226" rx="70" ry="92" fill="url(#mglow)"/>
+  <path d="M118 300 L92 360 H208 L182 300 Z" fill="url(#mspill)"/>
+  <rect x="116" y="148" width="68" height="153" fill="#fff8fb"/>
+  <rect x="120" y="152" width="58" height="149" fill="#e9e3ec"/>
+  <path d="M178 152 V301" stroke="#ffffff" stroke-width="3"/>
+  <circle cx="170" cy="230" r="2.6" fill="#b8aec2"/>
+  <g fill="#5a3f2e" opacity=".85">{dead}</g>
+  <path d="{vine}" stroke="#2e4a3a" stroke-width="1.6" fill="none"/>
+  <g fill="#2e4a3a">{leaves}</g>
+  {flowers}
+  <g fill="#f4f1f8" opacity=".75">{snow}</g>
+  <text x="150" y="374" text-anchor="middle" fill="#eeeaf3" font-family="Lora, Georgia, serif" font-size="13" letter-spacing="6">THE LIFE OF A</text>
+  <text x="150" y="398" text-anchor="middle" fill="#eeeaf3" font-family="Lora, Georgia, serif" font-size="26" letter-spacing="3">MAYFLOWER</text>
+  <text x="150" y="414" text-anchor="middle" fill="#f0a9c4" font-family="Inter, sans-serif" font-size="9" letter-spacing="4">CGREYICE</text>
+</svg>"""
+
+
 FISHERMAN = {"key": "", "dir": ROOT, "out": "", "comments": "", "cover": cover_html,
              "tag_links": {"Isekai": ("secret", "voyager/")}}
 VOYAGER = {"key": "voyager", "dir": ROOT / "voyager", "out": "voyager/", "comments": "voyager_comments",
            "cover": voyager_cover, "tag_links": {"Isekai": ("link", "../")}}
 ELSEWHERE = {"key": "elsewhere", "dir": ROOT / "elsewhere", "out": "elsewhere/", "comments": "elsewhere_comments",
              "cover": elsewhere_cover, "tag_links": {"LitRPG": ("link", "../voyager/")}}
+MAYFLOWER = {"key": "mayflower", "dir": ROOT / "mayflower", "out": "mayflower/", "comments": "mayflower_comments",
+             "cover": mayflower_cover, "tag_links": {"Tower climbing": ("link", "../voyager/")}}
 if ELSEWHERE_ON:
     VOYAGER["tag_links"]["Slow reveal"] = ("signin", "../elsewhere/")
-NOVELS = (FISHERMAN, VOYAGER, ELSEWHERE) if ELSEWHERE_ON else (FISHERMAN, VOYAGER)
+if MAYFLOWER_ON:
+    VOYAGER["tag_links"]["Tower climbing"] = ("phrase", "../mayflower/")
+NOVELS = (FISHERMAN, VOYAGER) + ((ELSEWHERE,) if ELSEWHERE_ON else ()) + ((MAYFLOWER,) if MAYFLOWER_ON else ())
 SUMMIT = {"key": "summit", "comments": ""}
 if SUMMIT_ON:
     FISHERMAN["door"] = "summit/"
