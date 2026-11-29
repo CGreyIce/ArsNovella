@@ -163,10 +163,36 @@
     });
   }
 
+  /* ---------- the third tag: a phrase, checked by hash; case and spacing don't matter ---------- */
+  var PHRASE = "72178dd18e22e895bee7d7b2650c5173a63bebdc821b8af2ac296964f71231a0";
+  function initPhrase() {
+    var tag = $("[data-phrase]"), box = $("[data-phrase-box]");
+    if (!tag || !box) return;
+    var form = box.querySelector("[data-phrase-form]"), input = form.elements.code, msg = box.querySelector("[data-phrase-msg]");
+    function show(open) {
+      box.hidden = !open;
+      tag.setAttribute("aria-expanded", String(open));
+      if (open) { msg.textContent = ""; input.value = ""; input.focus(); }
+    }
+    tag.addEventListener("click", function () { show(box.hidden); });
+    input.addEventListener("keydown", function (e) { if (e.key === "Escape") { show(false); tag.focus(); } });
+    input.addEventListener("input", function () { msg.textContent = ""; });
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      if (!window.crypto || !crypto.subtle) { msg.textContent = "Codes aren't available here."; return; }
+      sha256hex(input.value.trim().replace(/\s+/g, " ").toUpperCase()).then(function (h) {
+        if (h === PHRASE) { location.href = tag.getAttribute("data-href"); return; }
+        msg.textContent = "Wrong code.";
+        input.select();
+      });
+    });
+  }
+
   /* ---------- series page ---------- */
   function initSeries() {
     initSecret();
     initSignin();
+    initPhrase();
     var p = load(PKEY, null);
     var btn = $("[data-continue]");
     if (!p || !btn || !p.href) return;
