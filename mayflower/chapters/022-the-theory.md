@@ -249,7 +249,7 @@ The light that followed him hung in the air by his shoulder, small and white and
 
 "**Level up**," said the light.
 
-He sent the points down. He didn't think about it any more; his hand did it on its own, the way it had done every time since the white room. And the window came up, the way it always did, with the names on it. All of them. Everyone he'd ever been able to think of. He'd written them in on the first night, sitting on the floor in the white room with his back against the arch, and he'd never taken one off.
+He kept one point, the way he always did, and sent the other four down. He didn't think about it any more; his hand did it on its own, the way it had done every time since the white room. And the window came up, the way it always did, with the names on it. All of them. Everyone he'd ever been able to think of. He'd written them in on the first night, sitting on the floor in the white room with his back against the arch, and he'd never taken one off.
 
 He always wrote her name first. He'd never once let himself think about why.
 
@@ -257,7 +257,7 @@ For thirteen days, four of the names had come back the same. *Name held.* He did
 
 Ten days ago, the first of them had changed.
 
-He hadn't slept properly since. He'd read it every night, the way you press on a bruise. Tonight he opened the window, and sent the points, and read it, and three more had changed with it.
+He hadn't slept properly since. He'd read it every night, the way you press on a bruise. Tonight he opened the window, and sent the four, and read it, and three more had changed with it.
 
 He sat on the broken step in the city with no sky, with his ribs bound and his sword across his knees and his light beside him, and read the four lines again, and again, and didn't know what they meant, and knew exactly what they meant, and couldn't make his mind go anywhere else.
 
@@ -268,7 +268,7 @@ He sat on the broken step in the city with no sky, with his ribs bound and his s
 He sat there for a long time.
 
 [ Ledger · Floor 4 · Day 24
-Lv 20. Points 5. Sent below.
+Lv 20. Points 5. Kept 1. Sent below 4.
 Althea · not found below
 Xolalotl · not found below
 Gigichi · not found below
