@@ -253,19 +253,33 @@ Out on the step, he'd gone still. He was looking at the air in front of him. Xol
 
 He didn't do anything.
 
-Thea got up off the bench and went to the door and stood in it, behind him, with her staff, and didn't say anything, because she couldn't, much. She just stood there. And after a long moment he turned his head, just a little, the way he did, toward her.
+Then he turned his head. Not toward Thea. Past Higu's shoulder, through the bow window, across the bakery to the table. To her.
+
+Xola looked back at him with the heel of the loaf in her hand.
+
+He looked away first. Back at the air. Then, a moment later, at her again, as though he were checking she was still there.
+
+*What?* thought Xola. *What did I do?*
+
+Thea got up off the bench and went to the door and stood in it, behind him, with her staff, and didn't say anything, because she couldn't, much. She just stood there. And after a long moment he turned his head, just a little, the way he did, toward her. And then past her, into the bakery. At Xola. Again.
 
 Thea didn't write anything down. She didn't need to. She looked at him and lifted her eyebrows, very slightly, the exact face she used to make into her camera at midnight when he'd said something on stream that she thought was stupid and she wasn't going to dignify it with words.
 
-He breathed out.
+He looked at Xola one more time. A long one. The look you give a teacher across a room before you hand in a paper you know is coming back red.
 
-He put his hand up and pressed something in the air.
+Then he breathed out, and put his hand up, and pressed something in the air.
 
 [ Althea's party · 5 / 5 ]
 
 And there it was, in the corner of Xola's eye, where the three of theirs had always been. Four bars, now. No. *Five*. Thea's, Chi's, Higu's, her own, and under them, a new one, with a dash where the name should be, and a bar, and a number.
 
 *— · HP 64%*
+
+Sixty-four.
+
+She'd have said eighty. Upstairs on her knees with her hands on his ribs, and all the way down the hundred and four steps behind him, she'd have said eighty and been pleased with herself. And he'd let her. He'd limped the length of Lantern Street and chopped an onion into perfect little squares and sat in the sun on a step, and he'd been sixty-four the whole time, and said nothing, because nobody could see.
+
+That was what he'd kept looking at her for. Not Thea. Her. A party showed you everybody's bar. He'd known exactly who'd be looking at his, every fight, every floor, all the way up, and never once stop.
 
 She'd never seen his number before. Ninety-seven days, and she'd never once been able to see how hurt he was. She'd had to guess from blood on a fountain.
 
@@ -275,11 +289,17 @@ Xola stood up from the table and walked straight out of the bakery and past Thea
 
 "Thanks," he said.
 
-"Don't *thank* me, I'm still *angry*."
+"Don't *thank* me, I'm still *angry*." She hadn't taken her hands off his head. "You kept *looking* at me. In there. You *knew*."
 
-"I know."
+"I knew you'd see it."
 
-"You should have *asked*," said Xola. "That was number one. I've got the rest back now. Number four was *you made me be the one who held her up again*." She hadn't meant to say that. It came out anyway, the way the rain did. "I did, you know. On the calls. That week. And on the floors. I held her up, Ice. I did it before, and I did it again, because you weren't there to..." She stopped.
+"That's what it's *for*!"
+
+"You'd have had to keep looking at it." He moved one shoulder under her hands. "Every fight. All the way up. I didn't want to be one more thing you had to hold up."
+
+Xola stared down at him.
+
+"Number two," she said. "You don't get to *decide* that." Her voice went. "And number one, you should have *asked*. I've got the rest back now. Number four was *you made me be the one who held her up again*." She hadn't meant to say that. It came out anyway, the way the rain did. "I did, you know. On the calls. That week. And on the floors. I held her up, Ice. I did it before, and I did it again, because you weren't there to..." She stopped.
 
 He looked up at her, from the step, with water running down his face from her rain.
 

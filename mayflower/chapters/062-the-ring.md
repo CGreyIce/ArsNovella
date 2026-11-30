@@ -59,6 +59,22 @@ He looked at her for a long moment. Then something in his face went, a very smal
 
 "Good," said Thea.
 
+She meant it. She meant it with her whole chest. She'd come down out of the bells so glad she couldn't breathe, and somewhere between the hood and *I'm fine* the other thing had caught up with her, and now she was so angry with him she could hardly see.
+
+"You did all of it on your *own*," she said. Every word scraped on the way up. She spent them anyway. She'd have spent the lot. "All of it. Every floor. We came up behind you and found where you'd *bled*, Ice. A fountain on four you sat on all night. A bit of your shirt in a corner, gone stiff. And every time we got there, you'd just *gone*." Her voice cracked down the middle. She made it come back. "Nobody to heal you. Nobody to watch your back. Nobody even to *know*. Ninety-seven days, and you didn't let one single person *help*."
+
+He didn't say anything. He didn't look away from her, either. She gave him that.
+
+She thumped him in the chest, once, without letting go of his vest. On the right. She wasn't a monster.
+
+"Ow," he said.
+
+"*Good*."
+
+And under the angry, filling every place the angry didn't reach, the glad was still there, and it was too big for her. He was warm. He was breathing. His ribs were going under her knuckles, broken ones and all, and his eyes were open, and he'd said *hi*. Ninety-seven days of knowing nothing but a number every morning, and now she didn't need the number. He was just here.
+
+"You're okay," said Thea, which wasn't true, with his ankle and his ribs, and didn't matter. It came out in pieces. "You *idiot*. You're *okay*."
+
 The bell had stopped. She hadn't heard it stop. The room was very quiet, except for the two of them breathing, and somewhere far below, through the arches, a market.
 
 ***
@@ -139,6 +155,16 @@ He looked at the column for a long time.
 
 "I know."
 
+"I was angry with you at the fountain on four," said Higu. "I sat on the edge where you'd bled, and I was so angry I couldn't count." She said it the way she said the count, flat and careful, as though it were going in the margin. "I've been angry every morning since. I'm angry now."
+
+He didn't say *I know* again. Thea watched him not say it.
+
+Higu put the map down on the stone. Then she reached out and laid two fingers on the inside of his wrist, where you'd feel for it, and held them there. Her lips moved. Counting. Whatever the number was, she didn't say it. She only shut her eyes for a second, as though any number at all would have done.
+
+"And I'm glad," said Higu, with her eyes shut. Quieter still; Thea wouldn't have thought it could go quieter. "I'm so glad I don't know where to put it."
+
+She opened her eyes.
+
 "Ice," said Higu. "Please."
 
 It was what she'd said at the bottom of the stair. Thea heard him hear it.
@@ -149,7 +175,7 @@ It was what she'd said at the bottom of the stair. Thea heard him hear it.
 
 "I know," said Higu. "Please anyway."
 
-He looked at her. Then he said, "Okay," very quietly, and Higu nodded once, as though something had been written down, and folded the map.
+He looked at her. Then he said, "Okay," very quietly, and Higu nodded once, as though something had been written down, and picked the map up off the stone and folded it.
 
 ***
 
@@ -179,6 +205,14 @@ He didn't say anything for a moment.
 
 "*Okay*," said Chi, as though it were a fight she'd won, and wiped her face with the back of her sword hand, and got fish on it.
 
+Then her knees went. Not dramatically. She just sat down, all at once, on the stone at his feet with her shield in her lap, the way you sit down at the end of a long run when somebody finally says you can stop.
+
+"You're *alive*," said Chi. She said it like an accusation. "Look at you. You're *alive*." She glared at him down the length of his legs. "I'm so glad I could hit you."
+
+"You've got a sword," he said.
+
+"I *know* I've got a sword."
+
 ***
 
 And then Xola.
@@ -194,6 +228,8 @@ Xola's whole face crumpled.
 "*Ice coob*," she said. "*You stupid*... you *stupid*... ICE *COOB*..."
 
 She came across the room in about three steps and dropped down on her knees at his side and hit him in the shoulder with her fist. Not hard. Then harder. Then she put both hands flat on his chest beside Thea's fists and the rain came down out of nowhere, all over him, soft and warm and furious, on his face and his chest and his ankle and his ribs, water out of the air, as though Xola were trying to put out a fire with it.
+
+"You're *here*," said Xola, and hit him again, and the rain came harder. "You're *here*, and I'm so *happy*, I'm so happy I could *scream*, and I'm going to be *angry* about it for *years*. Do you hear me? *Years*."
 
 "I said I'd heal you so hard you cried," said Xola, crying. "I *said*. I said it on four. Ask Thea."
 
@@ -233,7 +269,7 @@ He looked up at her.
 
 "It wasn't," said Thea.
 
-He opened his mouth. Nothing came out of it. He lay on the stone with four of them round him, Xola across his legs and Chi standing at his feet with fish on her and Higu kneeling by his head with the map, and Thea on his chest, and he looked up at her, and there was nothing he could say to that, and she watched him know it.
+He opened his mouth. Nothing came out of it. He lay on the stone with four of them round him, Xola across his legs and Chi sitting at his feet with fish on her and Higu kneeling by his head with the map, and Thea on his chest, and he looked up at her, and there was nothing he could say to that, and she watched him know it.
 
 He shut his mouth.
 
