@@ -132,9 +132,15 @@ And Thea.
 
 *Go on. I'm right behind you.*
 
-He hadn't been able to turn round and look at her. He never could. He'd heard her say it with his hand on the door and his back to her, and he'd stood there for one more second that had nearly been the end of the whole thing, because one more second and he'd have turned, and seen her, and stopped.
+He'd heard her say it with his hand on the door and his back to her, and he'd stood there for one more second that had nearly been the end of the whole thing.
 
-He'd opened the door instead.
+He'd opened the door. And then he'd turned round.
+
+The once. He'd never done it, not on any floor, not for anything, and he'd done it on the grass with the light at his back, because it was the last time he'd ever see her face and he'd decided, with his hand on the knob, that he wasn't going out of her life looking at a door. The morning had come down on him as he turned, all of it at once. His knee had gone. He'd let it. He'd looked at her, in the wolf coat, with her hand up against the light and her mouth open, and he'd said it.
+
+*I love you.*
+
+Four years of calls. A year of nights. A hand's width that had never once closed. And he'd said it in three words in front of everyone, and then stepped back into the white before she could say a single thing, because if she'd answered him he'd never have been able to go.
 
 She'd have gone through after him. Right behind. She'd have put her foot on the threshold the way he had and felt it warm, and smelled her own street, and thought he was on the other side of it. Waking up in Malacca. Picking up his phone.
 
@@ -144,7 +150,7 @@ She'd be in Sydney now. In her flat, on the third floor, with the fire door and 
 
 She'd said it last night, wide awake, with him wide awake beside her. He'd heard it. He'd lain there in Xola's lap with his eyes shut so tight they hurt and heard it go into him and stay. She'd said it before, he knew; on nine, on the shelf, a hundred times, long after he'd gone under. He'd never heard any of those. He'd heard that one.
 
-He'd keep it. He'd have it for as long as he lived, and nobody else in any world would ever know it had been said.
+He'd keep it. He'd keep both of them: hers last night, and his this morning, the one she'd already lost by the time her foot was on the threshold. He'd have them for as long as he lived, and nobody else in any world would ever know they'd been said.
 
 That would have to be enough.
 

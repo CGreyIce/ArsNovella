@@ -238,9 +238,23 @@ It was white.
 
 It came out of the door the way the smell had: as if a window had been opened on the far side of somewhere. Warm, and white, and full of the smell of home. It lay across the grass and over all of them and Thea had to put a hand up against it. Through it, faintly, she could hear cicadas.
 
-He stepped into it.
+And he turned round.
 
-She saw him go. She'd think about it, later, for a very long time, in a place where she didn't know what she was thinking about. His back. His shield. The sword at his side and the loaf under his arm and a small purple shape on top of his head. One step, into the white, and the white closed round him the way water closes round a stone, and he was gone.
+Thea saw it happen and didn't understand it. He never turned round. Not on a stair, not in a fight, not on a beach with the sea coming in; not once, in four hundred days, had she seen him turn and look at the way he'd come. He turned now. All the way, with his back to the light and his face to them, and she saw it cost him. Whatever he'd been carrying since he got up that morning came down on him all at once, the way it always did when he went back, and his knee went, a little, and he let it.
+
+He wasn't looking at the four of them. He was looking at her.
+
+Just her. The way he'd looked at her across Mother Linnet's table, over the sum. The way he'd looked at her on the floor of a bell chamber, flat on his back, with her fists in his vest. As if there were nothing else on the floor at all.
+
+"I love you," he said.
+
+Out loud. Awake. In his ordinary voice, quite clearly, the way he said numbers, so there'd be no mistaking it.
+
+Thea's mouth was open. She'd had it open already, from before, from *go on*. Nothing came out of it. Everything she had was in it, four years of calls and a year of nights and a hand's width that had never once closed, and none of it would come, and she stood in the grass with her hand still up against the light and couldn't make a single sound.
+
+He didn't wait for one. He stepped back.
+
+Backwards, into the white, still looking at her. She'd think about it, later, for a very long time, in a place where she didn't know what she was thinking about. His face. Not his back, for once: his face, and his eyes on hers, and the sword at his side and the loaf under his arm and a small purple shape on top of his head. One step back, into the white, and the white closed round him the way water closes round a stone, and he was gone.
 
 Just gone. No sound. No flash. One moment there was a person in the doorway, and the next there was a doorway, full of light.
 
@@ -256,11 +270,13 @@ No axolotl. Just the mayflowers, and the grass, and the light lying across both.
 
 "It took him," said Xola, behind her. Her voice had gone very high and very small. "It *took* him. Squiddles. He went. Thea, he went *through*, it took him, it took him *with* him..." And she laughed, and sobbed, at the same time, and said "Oh, *good*. Oh, *good*," over and over, and Thea heard Chi put an arm round her without looking.
 
+Nobody said anything about the other thing. Thea felt them not say it, all three of them, the way you feel people stand back to let you through a door.
+
 Thea looked at the light.
 
 She thought: *he's there*. In the white. On the other side of it, already. In a room in Malacca with a fan going round, waking up on his back with an axolotl on his head and a loaf of bread in a cloth, not knowing why. Not knowing anything, maybe, about any of this. But knowing her. Knowing all of them. He'd be lying there at eight in the morning his time, eleven hers, and in a minute he'd pick up his phone.
 
-And she'd be there. She'd be on the other end of it.
+And she'd be there. She'd be on the other end of it. And the first thing she'd say, before *hi*, before anything, would be the thing she hadn't been able to say on the grass.
 
 "I'm going," said Thea.
 
@@ -270,7 +286,7 @@ She put her foot on the threshold.
 
 It was warm. It was warm the way a hand is warm, or the back of someone sitting in front of you. The light came up round her ankles, her knees. She smelled jasmine. She heard the cicadas, close now, loud, a whole summer of them, the sound of her street in January. She felt the bitumen, hot under her feet, through her boots, and then she wasn't wearing boots.
 
-She thought, one last time, the way you'd check a pocket: *his hand. He let go first.*
+She thought, one last time, the way you'd check a pocket: *he turned round. He turned round, and he said it. I'll say it back.*
 
 And then there was only white.
 

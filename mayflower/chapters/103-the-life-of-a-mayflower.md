@@ -178,11 +178,11 @@ He was very still.
 
 And Thea looked at him across the floor of his room, with his back against the desk and her note above his head and his nose gone purple from her own fist, and the fury was still there, all of it, white and hot and nowhere near finished. And under it, filling every place it didn't reach, the other thing. Bigger than the fury. Bigger than her. It had been there since the hood came off on a stone floor, and since before. Since a hill above a sea in a walking game, his voice getting smaller up a slope ahead of her. Since the calls. Since forever, probably.
 
-She'd never said it. Nobody had said it, in four hundred days and two years, on any floor. A hand's width, every night. Never closed.
+He'd said it once. On thirty, on the grass, turned round with the light at his back, the only time she'd ever seen him turn round. And she'd stood there with her mouth open and nothing in it, and he'd stepped back into the white, and she'd never said it back. A hand's width, every night for a year, never closed. And then two years with the answer in her mouth and nobody to give it to.
 
 She closed it.
 
-She'd meant to say it at home, properly, with her real voice. She'd decided that on thirty, on the last morning, with his hand still in hers. This was home. This was her real voice.
+She'd meant to say it at home, properly, with her real voice. She'd decided that on the grass, with her foot on the threshold and the light coming up round her ankles. This was home. This was her real voice.
 
 "I'm so angry with you I can't see straight," said Thea. "And I love you."
 
@@ -194,7 +194,7 @@ The fan went round. Outside, in the street, a motorbike went past and faded, and
 
 He looked at her the way he'd looked at her from a stone floor with the bell still ringing over them. As if she were the edge of a drop.
 
-"I love you," he said.
+"I love you," he said. "I still do. I said it on the grass, and then I said it every night after, to Alea, because there wasn't anybody else to say it to."
 
 His voice cracked straight down the middle. He didn't stop.
 

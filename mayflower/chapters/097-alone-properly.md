@@ -75,6 +75,8 @@ Alea would go low, the way she did, down to a grain of white beside his ear.
 
 He never said the other one. He'd said it once a night for most of a year, half asleep, and he'd heard it come back to him, once, on the last night, while he was still awake. He didn't think he'd earned it any more. He kept it anyway, somewhere it wouldn't get worn.
 
+What he said instead, last thing, every night, after *night, Alea*, very low, so that only she'd hear, was the thing he'd said on the grass. Three words. Alea never answered them. She didn't need to. They weren't for her, and they both knew who they were for.
+
 ***
 
 On thirty-one, the floor gave him its window, in a gully full of white flowers where a thing made of chalk and old teeth had come up out of the ground at him and gone down again in three pieces.

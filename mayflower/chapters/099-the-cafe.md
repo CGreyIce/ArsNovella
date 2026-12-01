@@ -7,7 +7,7 @@ date: 2026-12-02
 
 The café was in an old shophouse off Jonker Street, five minutes from the guesthouse and left at the corner, because Higu had found it and drawn a map. Thea liked it at once for reasons she couldn't have explained.
 
-It was long and narrow, the way the old houses here were, with folding wooden doors pushed back so the evening came in. Marble-topped tables, cold even in the heat. Patterned tiles worn smooth down the middle by a hundred years of feet. At the back, a square of open sky in the middle of the building, with a plant under it and a fan turning slowly over everything, as if stirring the heat would help.
+It was long and narrow, the way the old houses here were, with folding wooden doors pushed back so the evening came in. Marble-topped tables, cold even in the heat. At the back, a square of open sky with a plant under it, and a fan turning slowly over everything, as if stirring the heat would help.
 
 Outside, Jonker Street was getting ready for the night market. A trishaw went past covered in plastic flowers and fairy lights, playing a song at a volume that suggested it was the only song in the world. The light was going gold over the red roofs.
 
@@ -71,13 +71,13 @@ So here they were. And now she was here, she didn't know what for.
 
 "It *is* a nice street," said Xola loyally.
 
-Higu had stopped writing. Thea saw her glance up from the planner, at Thea's face, and then down again, at the corner of the page. Higu's planner went everywhere with her. She wrote her whole life in it in her small square hand, and in the top corner of every single day, before anything else, there was one word. Thea had seen it on every page she'd ever been shown. *Four.* With a full stop. Every morning for two years.
+Higu had stopped writing. Thea saw her glance up from the planner, at Thea's face, and then down again, at the corner of the page. In the top corner of every day in it, before anything else, there was one word. *Four.* With a full stop. Every morning for two years.
 
 She'd asked once. *Four what?*
 
 And Higu had looked at it for a long moment as if she'd never seen it before, and said, quite honestly, *I don't know. It feels like it needs writing*.
 
-Nobody had laughed. They'd all got one. Xola had *sit, plate*. Chi went through every door first, chin up, as though something might be waiting inside and she'd rather it met her. And Thea read the backs of things aloud, at night, to whoever couldn't sleep, and stayed on the call until they were asleep. And a bit after. She didn't know where she'd got it. She just couldn't bear to be the one who left first.
+Nobody had laughed. They'd all got one. Xola had *sit, plate*. Chi went through every door first, chin up. And Thea read the backs of things aloud, at night, to whoever couldn't sleep, and stayed on the call until they were asleep. And a bit after. She didn't know where she'd got it. She just couldn't bear to be the one who left first.
 
 "Have a cendol," said Xola. "You look like you need a cendol."
 
@@ -101,11 +101,17 @@ It didn't come back like a memory.
 
 A memory was a thing you went and got. This came and got her.
 
-One moment she was in a café in Malacca with a spoon in her hand, and the next she was in all of it at once. A white room with thirty-six circles on the wall, and a pencil note at sitting height. *if you're reading this i'm sorry*. Rain on a thatched roof. Mother Crane's arms folded in a doorway. A ledger and a line with no name in it, and her own voice saying *record withheld*, and a word under it. A fountain on four with blood on its edge. The bell. The bell going on and on over a stone floor, and a hood coming back under her fingers, and a face off a character sheet looking up at her as if she were the edge of a drop.
+It came in his voice.
+
+*I love you.*
+
+Three words, quite clear, in an ordinary voice, the way he said numbers. The second half of the sentence she'd sat up for at midnight for two years with her hand on the desk. It came first, before his name, before his face, and then everything else came down after it like a wall going over.
+
+One moment she was in a café in Malacca with a spoon in her hand, and the next she was in all of it at once. A white room with thirty-six circles on the wall, and a pencil note at sitting height. *if you're reading this i'm sorry*. Mother Crane's arms folded in a doorway. A ledger with no name in it, and *record withheld*, and a word under it. A fountain on four with blood on its edge. The bell. The bell going on and on over a stone floor, and a hood coming back under her fingers, and a face off a character sheet looking up at her as if she were the edge of a drop.
 
 *Hi.*
 
-The Hour. The heap. The rota. *Sit. Plate. All of it*, in Xola's voice, at a table on eight, to a boy who ate standing up. Higu's margin, a column of hours, every fourth number bigger than the rest. The hollow on the Reach. A hand, in the dark on a shelf in a tree, palm to palm, scar to scar. *Night, Alea*. *Night, Thea*. A valley on thirty with an ordinary sky. Mother Linnet's fire. A ten. A loaf in a cloth, *for the road*, and there'd been no road.
+The Hour. The heap. The rota. *Sit. Plate. All of it*, in Xola's voice, at a table on eight, to a boy who ate standing up. Higu's column of hours. A hand, in the dark on a shelf in a tree, palm to palm, scar to scar. *Night, Alea*. *Night, Thea*. A valley on thirty with an ordinary sky. Mother Linnet's fire. A ten. A loaf in a cloth, *for the road*, and there'd been no road.
 
 A door in the grass that looked like the door behind her own bin bay.
 
@@ -115,9 +121,11 @@ And him. Going first. The way he always went first. With Squiddles sitting on hi
 
 *Go on*, she'd said. *I'm right behind you.*
 
-And he'd stepped into the light.
+And he'd turned round. He'd never once turned round, on any floor, for anything, and he'd turned round for her, all the way, with his knee going under him, and looked at her and nobody else, and said it.
 
-And she'd gone after him. She'd been *right behind him*. She'd gone through that door two seconds after he did with her hands empty and her whole body sure that he'd be on the other side, and he hadn't been. There had been white, and then her own floor, her own ceiling, the fan going round, Chi's arm over her shins, and a hole the shape of a person in the middle of everything she was, and she hadn't even known it was there.
+And then he'd stepped back into the light before she could say a single word.
+
+And she'd gone after him. She'd been *right behind him*. She'd gone through that door two seconds after he did with her hands empty and the answer in her mouth and her whole body sure that he'd be on the other side, and he hadn't been. There had been white, and then her own floor, her own ceiling, the fan going round, Chi's arm over her shins, and a hole the shape of a person in the middle of everything she was, and she hadn't even known it was there.
 
 Two years.
 
