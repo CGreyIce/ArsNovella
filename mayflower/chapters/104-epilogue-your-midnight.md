@@ -181,7 +181,7 @@ She stayed on. Till he was asleep. And a long time after.
 
 She went to Malacca at Easter, for four days.
 
-His stepmum opened the door. The same door, the same front room behind it, the same clean tiles, and Thea stood on the step with her bag and her shoes already off this time, lined up beside the slippers, side by side, exactly, the way Higu would have done it.
+His stepmum opened the door. The same door, on the same corridor on the twenty-ninth floor, the same front room behind it, the same clean tiles, and Thea stood on the doormat with her bag and her shoes already off this time, lined up on the rack beside the slippers, side by side, exactly, the way Higu would have done it.
 
 His stepmum looked at her for a long moment.
 

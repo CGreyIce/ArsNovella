@@ -5,13 +5,13 @@ volume: 5
 date: 2026-12-02
 ---
 
-Thea went upstairs without deciding to.
+Thea went through the gap without deciding to.
 
-It was like her hand on the shelf in the tree. It just went. One minute she was sitting at a stranger's dining table in her socks with a glass of water she hadn't drunk, and the next she was on the stairs, and her feet knew where they were going before she did. Up. Toward the sound of the fan.
+It was like her hand on the shelf in the tree. It just went. One minute she was sitting at a stranger's dining table in her socks with a glass of water she hadn't drunk, and the next she was going through the gap in the wall into the other flat, and her feet knew where they were going before she did. Across. Toward the sound of the fan.
 
 The door at the top was half open. She pushed it the rest of the way.
 
-It was a small room. She'd known it would be. *The fan going round and the Saturday-morning noise of Malacca coming in through the window.* The fan was going round now, ticking on every third turn. The window had louvres, open, and the orange of the street lamps came through them in stripes, with a motorbike and somebody's radio. A wardrobe. A calendar on the wall, still on October. A bed with the duvet half dragged off it onto the floor, the way somebody leaves it when they get up in the night. And a desk, with a dark screen on it, and a pair of headphones set down beside the keyboard very carefully, as though they might break, and a phone lying face up beside them, dead. There was a pale square on the floor in front of the desk where a chair should have been. His dad had taken it downstairs.
+It was a small room. She'd known it would be. *The fan going round and the Saturday-morning noise of Malacca coming in through the window.* The fan was going round now, ticking on every third turn. The window had louvres, open, and the orange of the street lamps came through them in stripes, with a motorbike and somebody's radio. A wardrobe. A calendar on the wall, still on October. A bed with the duvet half dragged off it onto the floor, the way somebody leaves it when they get up in the night. And a desk, with a dark screen on it, and a pair of headphones set down beside the keyboard very carefully, as though they might break, and a phone lying face up beside them, dead. There was a pale square on the floor in front of the desk where a chair should have been. His dad had taken it through to the other side.
 
 Somebody had kept it clean. All of it. There wasn't a speck of dust on the desk, or on the duvet on the floor. Three years, and somebody had come in here every week and dusted a room that belonged to nobody, and dusted round a duvet nobody had picked up, because picking it up would have been touching it.
 
@@ -51,7 +51,7 @@ She sat down on the floor with her back against the side of his bed, and her kne
 
 ***
 
-She heard him on the stairs.
+She heard him come through the gap.
 
 Slow. She knew the slow. It was the way he went up a stair on a floor he didn't know, counting under his breath, one hand on the wall. He wasn't counting now. She could hear him not counting.
 
@@ -147,11 +147,11 @@ Thea thought about Slep, saying *hey* down a phone in a calm voice. About a sand
 
 "It worked," she said. "For them."
 
-"I know. Chi told me. On the step. And I heard Xola on the stairs." He swallowed. "I'm glad. I'm so glad, Thea."
+"I know. Chi told me. By the door. And I heard Xola by the gap." He swallowed. "I'm glad. I'm so glad, Thea."
 
 "And mine?"
 
-He didn't answer straight away. He reached up, without looking, and something came up in the air beside his shoulder. A window. Small and faint, like a ghost of the ones on the floors. She looked at it and knew at once where it had come from: downstairs, curled up somewhere near him, there was a girl with a white glint in her eye who could still do this, just for him.
+He didn't answer straight away. He reached up, without looking, and something came up in the air beside his shoulder. A window. Small and faint, like a ghost of the ones on the floors. She looked at it and knew at once where it had come from: through the gap, curled up somewhere near him, there was a girl with a white glint in her eye who could still do this, just for him.
 
 He turned it round in the air so that it faced her.
 
@@ -226,7 +226,7 @@ It was very short. It was not, in any way, elegant. Her knee was on his foot and
 
 ***
 
-When they came downstairs it was gone eleven, and the front room had become a heap.
+When they came back through the gap it was gone eleven, and his parents' front room had become a heap.
 
 Somebody had pushed the sofa back against the wall and spread his dad's blankets over the whole floor, and the three of them were already on it in the lamplight in the shape they'd slept in on every floor since nine. Xola across the bottom of where everyone's legs would be, with Squiddles on her stomach. Higu at the end with her planner under her pillow. Chi on the far side.
 
@@ -234,7 +234,7 @@ On the far side. Not by the door.
 
 Thea saw it, and saw Chi see her see it, and Chi said nothing at all, and rolled over, and lay with her back to the hall and the front door for the first time in two years, and pulled the blanket up to her chin.
 
-His stepmum was standing in the kitchen doorway with a tea towel, watching. His dad had gone up. When Thea looked at her she nodded, once, the way you'd nod at someone you'd decided about, and turned off the kitchen light and went up after him.
+His stepmum was standing in the kitchen doorway with a tea towel, watching. His dad had gone to bed. When Thea looked at her she nodded, once, the way you'd nod at someone you'd decided about, and turned off the kitchen light and went to bed after him.
 
 Xola lifted her head.
 
@@ -254,7 +254,7 @@ Thea watched it happen. Not a flash, not a light. Just smaller, and smaller, the
 
 The white glint was in her eyes. Thea could see it from where she lay.
 
-In her pocket, her phone had been buzzing for an hour. She'd felt it through the stairs and the kiss and everything. The big group. All of them. Thirty-five people remembering at once, and his name, over and over, and Gabe's. She took it out and turned it off without looking and put it face down on the blanket.
+In her pocket, her phone had been buzzing for an hour. She'd felt it through the kiss and everything. The big group. All of them. Thirty-five people remembering at once, and his name, over and over, and Gabe's. She took it out and turned it off without looking and put it face down on the blanket.
 
 "Okay," he said, to the ceiling. "I'm lying down."
 
@@ -266,7 +266,7 @@ In her pocket, her phone had been buzzing for an hour. She'd felt it through the
 
 Higu's hand found his foot in the dark. Thea felt him feel it.
 
-Then nothing landed. That was the strangest thing. Thea lay beside him and waited for it, out of habit, the way she'd waited every night on every floor: for his breath to go in and hold, for the bill. And it didn't come. There was no bill down here. There was nothing he'd been carrying that was waiting to drop on him the moment he stopped. He'd stopped. He was lying on a floor in his father's house, and nothing happened at all.
+Then nothing landed. That was the strangest thing. Thea lay beside him and waited for it, out of habit, the way she'd waited every night on every floor: for his breath to go in and hold, for the bill. And it didn't come. There was no bill down here. There was nothing he'd been carrying that was waiting to drop on him the moment he stopped. He'd stopped. He was lying on a floor in his father's home, and nothing happened at all.
 
 She heard him notice. She heard him breathe out, slowly, all the way, the way she'd never once heard him breathe out on any floor.
 
@@ -292,7 +292,7 @@ And he meant it. She could hear that too.
 
 She lay awake for a while after.
 
-She'd said she would, on nine, in a tree. *Every one of mine. Till you're asleep, and a bit after.* She did. She lay on her back with his hand in hers and listened to the heap: Chi snoring, ceremonially, on the far side, and Xola saying something cross and unintelligible in her sleep, and Squiddles going *prrp*, and Higu turning over once at the bottom with her hand still on his foot. The fan, upstairs, going round over an empty room. Malacca outside, a motorbike, a lizard, somebody's television turned down low. His breathing beside her going slowly, slowly longer.
+She'd said she would, on nine, in a tree. *Every one of mine. Till you're asleep, and a bit after.* She did. She lay on her back with his hand in hers and listened to the heap: Chi snoring, ceremonially, on the far side, and Xola saying something cross and unintelligible in her sleep, and Squiddles going *prrp*, and Higu turning over once at the bottom with her hand still on his foot. The fan, through the gap, going round over an empty room. Malacca outside, a motorbike, a lizard, somebody's television turned down low. His breathing beside her going slowly, slowly longer.
 
 She thought about a song.
 

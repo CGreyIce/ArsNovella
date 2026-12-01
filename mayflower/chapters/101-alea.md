@@ -7,7 +7,9 @@ date: 2026-12-02
 
 The woman who opened the door was small and straight-backed, and she was wiping her hands on her trousers, and her eyes were red.
 
-That was the first thing Xola saw, over Chi's shoulder, over Thea's. Red, the way eyes went when you'd been crying for a while and had only just stopped. The woman looked out at the four of them on her porch under the light, with her hand still on the door, and opened her mouth to say something polite.
+That was the first thing Xola saw, over Chi's shoulder, over Thea's. Red, the way eyes went when you'd been crying for a while and had only just stopped. The woman looked out at the four of them in the corridor under the light, with her hand still on the door, and Xola saw her count them. One, two, three, four.
+
+"He said you'd come," said the woman.
 
 Thea went straight past her.
 
@@ -19,9 +21,9 @@ Her *shoes*.
 
 The woman looked at her. Then down at Thea's trainers going across her clean tiles, and then, very slowly, across the room behind her, at whatever was at the back of it.
 
-Chi went in after Thea. She got her shoes off in one movement on the step, toe to heel, the way a knight gets out of a stirrup, and went. Xola stood on one leg on the porch fumbling with her strap with Higu behind her lining her own shoes up on the step beside the slippers, side by side, exactly, because Higu would line up her shoes on the way into a burning building. And then Xola was in too, in her socks, on the cold tiles of a front room in Malacca that smelled of garlic and ginger and floor cleaner and somebody's dinner, and she could hear the fan going somewhere upstairs.
+Chi went in after Thea. She got her shoes off in one movement on the doormat, toe to heel, the way a knight gets out of a stirrup, and went. Xola stood on one leg in the corridor fumbling with her strap with Higu behind her lining her own shoes up on the rack beside the slippers, side by side, exactly, because Higu would line up her shoes on the way into a burning building. And then Xola was in too, in her socks, on the cold tiles of a front room in Malacca that smelled of garlic and ginger and floor cleaner and somebody's dinner, and she could hear a fan going round somewhere on the far side of it.
 
-A sofa. A staircase going up. A man getting up off the sofa with a phone still at his ear. At the back, a doorway into a kitchen, yellow light, the clink of a bowl being put down.
+A sofa. A wide doorway knocked through the far wall into another living room just like this one, with a light on in it and no door. A man getting up off the sofa with a phone still at his ear. At the back, a doorway into a kitchen, yellow light, the clink of a bowl being put down.
 
 And in the kitchen doorway, with a tea towel in his hands, a person.
 
@@ -81,7 +83,7 @@ Thea turned her head and looked at her.
 
 Behind Xola, Chi stopped so suddenly that Higu walked into her back.
 
-Nobody said anything. The fan went round upstairs. By the sofa the man still had his phone in his hand. The woman from the door had followed them through and stood with her hand flat on her chest.
+Nobody said anything. Through the gap, on the other side, the fan went round. By the sofa the man still had his phone in his hand. The woman from the door had followed them through and stood with her hand flat on her chest.
 
 The girl looked at Thea.
 
@@ -295,7 +297,7 @@ His dad was the first. He put his phone face down on the counter, carefully, the
 
 His dad nodded slowly, as though that were an answer to a much longer question, and maybe it was.
 
-"I'll get chairs," he said, and went upstairs to get them.
+"I'll get chairs," he said, and went through the gap to get them.
 
 Xola sat back on her heels with Squiddles in her lap and looked at Ice.
 

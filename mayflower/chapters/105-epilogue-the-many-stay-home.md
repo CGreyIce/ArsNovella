@@ -7,9 +7,9 @@ date: 2026-12-02
 
 The fan still clicked.
 
-He lay on his back on his old bed in his old room at six in the morning with his wedding shirt hanging on the back of the door, and listened to it go round. Click, at the top of every turn. The same click. He'd been meaning to fix it for years. He'd decided, about a year ago, lying exactly here, that he wasn't going to.
+He lay on his back in his own room at six in the morning with his wedding shirt hanging on the back of the door, and listened to it go round. Thea had spent the night at the guesthouse with the others, because Xola said it was bad luck otherwise, and the bed was too big without her. Click, at the top of every turn. The same click. He'd been meaning to fix it for years. He'd decided, about a year ago, lying exactly here, that he wasn't going to.
 
-There was a calendar on the wall where the door had been. A new one. He bought one every year now, from the shop at the end of the road, and hung it on the same nail, and turned it over on the first of every month, carefully, in the morning, before anything else. It said November. It was the right month. He looked at it for a long time, because he could, and because it was.
+There was a calendar on the wall where the door had been. He bought a new one every year now, and hung it on the same nail, and turned it over on the first of every month, before anything else. It said November. It was the right month. He looked at it for a long time, because he could, and because it was.
 
 Saturday the fifteenth.
 
@@ -17,11 +17,11 @@ Five years ago today, at ten to two in the morning, he'd taken his headphones of
 
 Thea had picked the date.
 
-She'd done it at the kitchen table at his dad's, in front of everybody, with a pen, as though she were writing a number in a margin. *The fifteenth*, she'd said. *November.* And his stepmum had put down her cup, and his dad had looked at him across the table, and Ice had opened his mouth to say *are you sure*, and Thea had said, without looking up, *so that the day has something else in it*.
+She'd done it at the kitchen table on his parents' side, in front of everybody, with a pen, as though she were writing a number in a margin. *The fifteenth*, she'd said. *November.* And his stepmum had put down her cup, and his dad had looked at him across the table, and Ice had opened his mouth, and Thea had said, without looking up, *so that the day has something else in it*.
 
 He'd shut his mouth.
 
-She'd been right. She was usually right. It was the most annoying thing about her, and he'd have said so, if anyone had asked, and then gone and stood in the kitchen for a while with his back to everybody until his face had sorted itself out.
+She'd been right. She was usually right. It was the most annoying thing about her.
 
 ***
 
@@ -57,13 +57,17 @@ Thea had looked down at his pocket.
 
 "*He dropped the box*," said Alea.
 
-He had. He'd dropped it on the tiles, and it had rolled under the table, and he'd had to go after it on his hands and knees while the whole café cheered. It hadn't mattered. Nothing about it had mattered except the one word, and she'd said it before he'd even asked.
+He had. He'd dropped it on the tiles, and it had rolled under the table, and he'd had to go after it on his hands and knees while the whole café cheered. It hadn't mattered.
 
-She'd moved in March. Four boxes and a fan she'd refused to leave behind, because it was the fan from her flat, the one that ticked at the top of every turn, and she said she couldn't sleep without it. Now there were two fans in the flat by the river, ten minutes from his dad's, and they clicked out of time with each other all night, and he'd lain awake the first week listening to them, and then never again.
+She'd moved in March. Four boxes and a fan she'd refused to leave behind, because it was the fan from her flat, the one that ticked at the top of every turn, and she said she couldn't sleep without it.
+
+The weekend before she came, he and his dad had put a door in the gap. The doorway between the two living rooms had stood open for as long as anyone could remember. They hung a plain wooden door in it, his dad holding it level while Ice did the screws, and then his dad stood back and said *there*, and that was all. It was hardly ever shut. But it was there, and it meant his side of the twenty-ninth floor was theirs now, his and Thea's. Thea had stood in front of it the day she arrived, with a box in her arms, and read the little stamped print on the hinges out of habit, and cried.
+
+Now there were two fans on his side, and they clicked out of time with each other all night, and he'd lain awake the first week listening to them, and then never again.
 
 ***
 
-At eight his dad knocked on the door and came in without waiting.
+At eight his dad came through the door in the gap, knocked on his bedroom door, and came in without waiting.
 
 He'd got his good trousers on and his good shirt, and his tie in his hand, not tied, and he stood in the doorway and looked at Ice sitting on the end of the bed in his wedding shirt with the cuffs still undone.
 
@@ -85,7 +89,7 @@ Ice did his dad's tie. His dad stood very still for it with his chin up, the way
 
 "Seven," said his dad. "I'll take seven." He looked at Ice a moment longer. Then he put his hand on the back of Ice's neck, briefly, the way he had when Ice was small, and went out, and Ice sat on the end of the bed for a while afterwards and did his own cuffs very slowly.
 
-Downstairs, his stepmum had made enough breakfast for eleven people, and was crying, and putting more eggs on.
+Through the door in the gap, on his parents' side, his stepmum had made enough breakfast for eleven people, and was crying, and putting more eggs on.
 
 "Sit," she said. "Plate."
 
@@ -117,7 +121,7 @@ It was. She fixed it, standing on her chair, with small exact fingers, while his
 
 Gabe came at ten, from his hotel, with his suit in a bag over his shoulder and his hair still wet.
 
-He'd flown in from Australia the night before. He'd stood on the step and hugged Ice so hard Ice's feet came off the ground, and then put him down and held him at arm's length and looked at him, the way he'd looked at him every time since that Friday in January when the whole world had remembered at once and his phone had rung forty times in an hour.
+He'd flown in from Australia the night before. He'd stood in the corridor outside the front door and hugged Ice so hard Ice's feet came off the ground, and then held him at arm's length and looked at him, the way he'd looked at him every time since the Friday the whole world remembered.
 
 "You look like a waiter," said Gabe.
 
@@ -127,7 +131,7 @@ He'd flown in from Australia the night before. He'd stood on the step and hugged
 
 Ice didn't know what to say to that. He said nothing, which Gabe had always been fine with.
 
-They walked down to the river together, the two of them, in their suits in the heat, with Alea between them holding a hand each and swinging her feet off the ground every few steps because she'd found out you could. Gabe talked the whole way. About the flight, and his mum, and the house, which was too big, his mum had picked it, she wasn't even pretending.
+They took the lift down twenty-nine floors and walked to the river together, the two of them, in their suits in the heat, with Alea between them holding a hand each and swinging her feet off the ground every few steps because she'd found out you could. Gabe talked the whole way. About the flight, and his mum, and the house, which was too big, his mum had picked it, she wasn't even pretending.
 
 "Did I ever tell you," said Gabe, "I won the lottery once? Years ago. Before you went away." He laughed. "On a ticket I don't remember buying. Never worked out where it came from. Mad, isn't it."
 
@@ -147,7 +151,7 @@ Thea had wanted it here. Nobody had argued.
 
 There were chairs now, in rows, under the tree. White ones, borrowed, not quite matching. Lanterns in the branches. And people in the chairs: more people than he'd ever had in one place who'd come there for him.
 
-His dad and his stepmum at the front. Both families. Slep, in the second row, calm, in a dark shirt, sitting very straight, with a small purple axolotl on the seat beside him in a box with holes in it, looking out through the holes with deep personal disapproval. Chi's boyfriend, who had brought a camera and was being told by somebody to put it away. Higu's boyfriend, who was holding Higu's planner for her, carefully, in both hands, as though he'd been told what would happen to him if he dropped it.
+His dad and his stepmum at the front. Both families. Slep, in the second row, calm, in a dark shirt, sitting very straight, with a small purple axolotl on the seat beside him in a box with holes in it, looking out through the holes with deep personal disapproval. Chi's boyfriend, with a camera he'd been told to put away. Higu's boyfriend, holding Higu's planner in both hands as though he'd been told what would happen if he dropped it.
 
 And behind them, the names. Deston. Rachael. Hana. Maigo. Calvin. A dozen more from the league, from four years of nine o'clocks. People who'd forgotten him for three years and remembered him all at once on an ordinary Friday, and never once, any of them, asked him where he'd been.
 
@@ -163,7 +167,7 @@ Everyone in the chairs turned round.
 
 That was what you did. That was what happened at a wedding. The music started and everybody turned round in their seats to look at the door, and the one at the front turned round too, to watch her come.
 
-He'd never been able to do it. Not on a stair, not in a fight, not on a beach with the sea coming in. He'd done it once, on the grass on thirty, with the light at his back and everything he'd been carrying all morning coming down on him at once, and his knee going, because it was the last time he'd ever see her face.
+He'd never been able to do it. Not on a stair, not in a fight, not on a beach with the sea coming in. He'd done it once, on the grass on thirty, with his knee going, because it was the last time he'd ever see her face.
 
 He turned round.
 
@@ -177,7 +181,7 @@ Xola was holding her up now. Arm in arm, in the doorway of a shophouse courtyard
 
 And Thea.
 
-He'd known her face for four years as a drawing on a screen, and for four hundred days as a drawing come real, a hand's width from his in the dark, and for nearly two years now as just her. Just a person. The most ordinary, most extraordinary thing he'd ever seen.
+He'd known her face for four years as a drawing on a screen, and for four hundred days as a drawing come real, and for nearly two years now as just her. The most ordinary, most extraordinary thing he'd ever seen.
 
 She was looking at him already. She'd been looking at him from the moment she reached the doorway. She looked at him the whole length of the courtyard, under the lanterns, the way she'd looked at him the whole length of an airport hall once, on purpose, because she could.
 
@@ -207,9 +211,7 @@ She always said it first. She'd said it first every single time for two years. B
 
 His turn.
 
-He'd planned his for four months, too. He'd had it in one place, the way Higu did things. He'd said it over in his head on the walk down to the river with Alea swinging between them.
-
-He'd forgotten all of it. Of course he had.
+He'd planned his for four months, too. He'd forgotten all of it. Of course he had.
 
 "I had a list," he said.
 
@@ -301,7 +303,7 @@ Alea opened one eye.
 
 It went quiet. All down the table. Thea's hand went still in his. Higu looked up from her planner. Xola, half asleep against Slep, lifted her head.
 
-They'd asked it every morning for four hundred days. On every floor. In turn, by the count. Five lights saying the same five words, *four other Players*, and it had meant *he's alive* and then *we're all here* and then, at the very end, on a green valley floor, *one more morning*. He'd asked it for two years after that, on his own, on every floor from thirty-one to a hundred, and every morning she'd told him *there are no other Players*, and he'd said *good*, to the sky.
+They'd asked it every morning for four hundred days, in turn, by the count, and it had meant *he's alive* and then *we're all here* and then, on a green valley floor, *one more morning*. He'd asked it for two years after that, on his own, and every morning she'd told him *there are no other Players*, and he'd said *good*, to the sky.
 
 Alea looked at Chi for a long moment, with the white glint very bright in her one open eye.
 
@@ -333,9 +335,11 @@ The spring follows the mayflower all the way up. And then it brings it home.
 
 ***
 
-They walked back to the flat by the river at one in the morning, the two of them, with their shoes in their hands. Alea had gone home with her grandparents, asleep on his dad's shoulder, child-sized again, with her crown of flowers in his stepmum's handbag and her tail hanging down his dad's back. His dad had carried her up the road very slowly, the whole way, as though she were made of glass, and not once looked as though he minded.
+They came back up to twenty-nine at one in the morning, the two of them, with their shoes in their hands. Alea had gone home hours before with her grandparents, asleep on his dad's shoulder, child-sized again, with her crown of flowers in his stepmum's handbag and her tail hanging down his dad's back. His dad had carried her all the way from the car to the lift and along the corridor very slowly, as though she were made of glass, and not once looked as though he minded.
 
-The two fans were going round in the flat when they let themselves in. Click. Tick. Out of time with each other, the way they always were.
+They let themselves in quietly, through his parents' dark front room, past the shut door where his dad was snoring and a small black tail was hanging off the end of a camp bed. Through the door in the gap. And Thea shut it behind them, softly, for once.
+
+The two fans were going round on their side. Click. Tick. Out of time with each other, the way they always were.
 
 He lay down on his back in the dark. Thea lay down beside him. Not a hand's width. Not anything. Just beside him, the whole way, with her head on his shoulder and her hand flat on his chest, the way she'd once had both fists in his vest on a stone floor with a bell ringing over them.
 
@@ -349,7 +353,7 @@ He was awake. She knew he was awake. She said it anyway, the way she said it eve
 
 He thought about saying *see you in the morning*. He didn't need to. She'd be there. She'd be there every morning.
 
-Somewhere in the dark by his ear, so faint he'd have missed it if he hadn't been looking for it every night for five years, a window came up. Small. Very small. The size of a light, if you were a long way off. Alea had left it there for him, the way she sometimes did, from his dad's house ten minutes away, because she was tied to him, and because she knew he'd look.
+Somewhere in the dark by his ear, so faint he'd have missed it if he hadn't been looking for it every night for five years, a window came up. Small. Very small. The size of a light, if you were a long way off. Alea had left it there for him, the way she sometimes did, from the other side of the door in the gap, twenty steps away, because she was tied to him, and because she knew he'd look.
 
 It had his name at the top.
 

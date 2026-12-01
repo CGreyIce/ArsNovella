@@ -69,15 +69,15 @@ He caught sight of himself then, in the black of the dead screen. He hadn't mean
 
 He looked like somebody who'd been away.
 
-Downstairs, someone put a pot lid down on a counter, and a man's voice said something low, and a woman's said something back.
+Through the wall, on the other side, someone put a pot lid down on a counter, and a man's voice said something low, and a woman's said something back.
 
 ***
 
-He went down the stairs with his hand on the wall.
+He went out through his own living room with his hand on the wall.
 
-Habit. He counted them under his breath. Fourteen. He'd never known that. He'd gone up and down these stairs his whole life and never once counted them, and he'd counted every stair in a tower a hundred floors high.
+Habit. He counted his steps under his breath. Fourteen, from his door to the gap. He'd never known that. He'd walked it every day for years and never once counted it, and he'd counted every stair in a tower a hundred floors high.
 
-The kitchen was at the back, where it had always been, through the front room. The light was on in it already against the evening. He could hear the oil going in a pan and smell the garlic, and ginger, and rice, and he stopped in the doorway with Squiddles on his head and Alea just behind his elbow, and they were both there.
+The gap was where it had always been: a doorway knocked through the wall between the two living rooms, his unit and theirs, with no door in it, because nobody had ever needed one. Through it was his parents' side, and their sofa, and the kitchen beyond it, where it had always been. The light was on in it already against the evening. He could hear the oil going in a pan and smell the garlic, and ginger, and rice, and he stopped in the doorway with Squiddles on his head and Alea just behind his elbow, and they were both there.
 
 His stepmum at the stove, with her back to him.
 
@@ -95,7 +95,7 @@ At the stove his stepmum turned round with the spatula in her hand, to see what 
 
 Nobody said anything.
 
-The oil hissed. Somewhere across the roofs a motorbike went past and was gone. His dad put the spoon down on the table, very carefully, beside the bowl, as though it mattered exactly where it went.
+The oil hissed. Far below, twenty-nine floors down, a motorbike went past and was gone. His dad put the spoon down on the table, very carefully, beside the bowl, as though it mattered exactly where it went.
 
 "You're back," said his dad.
 
@@ -319,25 +319,51 @@ All of it. They remembered all of it. Right now. Wherever they were.
 
 "Oh," he said. "Oh, no."
 
-He thought about the phone upstairs, face up on the desk, dead. He thought about plugging it in. He thought about what would be in it when it woke up, four names, all at once, and he found that his hands, which had held a sword through the face of a thing made of every stair he'd ever climbed, were shaking.
+He thought about the phone in his room, through the gap, face up on the desk, dead. He thought about what would be in it when it woke up, four names, all at once, and he found that his hands, which had held a sword through the face of a thing made of every stair he'd ever climbed, were shaking.
 
-He'd go up in a minute. He'd plug it in in a minute.
+He knew them. That was the trouble. He knew exactly what four people did when they remembered something like that. They didn't ring. They came.
+
+He turned round from the sink.
+
+"They're going to come," he said.
+
+His stepmum stopped wiping the counter. In the front room, his dad took the phone away from his ear.
+
+"Four of them," said Ice. "Girls. Friends. From where I was." He didn't know how to say the rest, so he said it the way Higu would have, plainly, all in one place. "I don't know when. I don't know how they'll find out where I live. But they will, and they'll come. Tonight, probably. That's what they do." He swallowed. "Let them in. Please. Whatever they're like when they get here. And one of them's going to hit me."
+
+His stepmum looked at him for a long moment.
+
+"Which one?" she said.
+
+"Thea."
+
+"Is she the one?"
+
+He didn't answer that. He didn't have to. His stepmum looked at his face and nodded, once, the way you'd nod at a number you'd checked twice, and went back to the counter.
+
+His dad was already dialling. "I'll ring down to the guard," he said, and did, in the voice he used for things that were going to be done properly: *four girls, tonight, let them up, twenty-nine.* Then he put the phone down on his knee and looked at Ice through the kitchen doorway. "Anything else?"
+
+"No," said Ice. And then: "Thank you."
 
 He picked up the last bowl to dry it.
 
+He dried it for a long time. Half an hour, nearly, by the clock on the wall, one bowl, round and round with the tea towel, while his stepmum wiped a counter that was already clean and his dad sat on the sofa with his phone face down on his knee and didn't answer it any more, and nobody said anything at all.
+
 The doorbell went.
 
-It went once, long, the way somebody rings when they're not going to ring twice. His stepmum looked up from wiping the counter.
+It went once, long, the way somebody rings when they're not going to ring twice. His stepmum looked up, and at the clock. Twenty past eight. She put down the cloth.
 
-"At this time?" she said, and looked at the clock on the wall. Twenty past eight. She put down the cloth and went through to the front room, wiping her hands on her trousers, past his dad on the sofa with the phone at his ear.
+"That'll be them," she said, and went through to the front door, wiping her hands on her trousers, past his dad on the sofa.
 
-"Expecting someone?" said his dad, to Ice, through the doorway, with his hand over the phone.
+His dad looked at Ice through the kitchen doorway.
 
-"No," said Ice. And then, because it was true: "I don't know."
+"Ready?" said his dad.
+
+"No," said Ice. And then, because it was true: "Yes."
 
 Beside him, on the chair, Alea had stopped drying.
 
-Her ears had turned. Both of them, all the way, toward the front of the house. Toward the door. Her tail had gone very still. And in her eyes, the white glints had gone bright, brighter than he'd ever seen them, the way her light used to go bright on a stair on four when she was about to say a number.
+Her ears had turned. Both of them, all the way, toward the front door. Her tail had gone very still. And in her eyes, the white glints had gone bright, brighter than he'd ever seen them, the way her light used to go bright on a stair on four when she was about to say a number.
 
 "*Four*," said Alea.
 

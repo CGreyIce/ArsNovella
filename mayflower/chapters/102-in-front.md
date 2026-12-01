@@ -9,7 +9,7 @@ Chi was sitting between him and the door.
 
 She noticed about twenty minutes after she'd done it. She was on the floor of his front room, where they'd all ended up somehow, with her back against the sofa and her legs out, and he was on the floor beside her with his back against the same sofa and a bag of peas on his face, and she'd put herself on the side nearest the hall. Nearest the front door. Without thinking. The way she'd sat on a hundred floors, with her shield on her knee and her face to the way in.
 
-She didn't have a shield. She didn't have a knee to put one on that wasn't already shaking. The front door was shut, and Higu had locked it behind them, because Higu locked doors, and on the other side of it there was a porch with a row of shoes on the step and a potted plant somebody watered and a quiet street in Malacca where lizards were chirping on the walls.
+She didn't have a shield. She didn't have a knee to put one on that wasn't already shaking. The front door was shut, and Higu had locked it behind them, because Higu locked doors, and on the other side of it there was a corridor with a rack of shoes by the door and a potted plant somebody watered, and a lift, and twenty-nine floors of Malacca going down in the dark to a road where lizards were chirping on the walls.
 
 Nothing was coming.
 
@@ -21,7 +21,7 @@ She stayed where she was. She didn't know how to move.
 
 ***
 
-His dad came back down the stairs with three plastic stools stacked on top of a desk chair and set them out round the dining table without a word.
+His dad came back through the gap with three plastic stools stacked on top of a desk chair and set them out round the dining table without a word.
 
 He was a quiet man. Chi didn't know anything else about him and decided, watching him, that she didn't need to. He set the chairs out the way you'd set out a thing that mattered, squaring each one to the table, and then went into the kitchen, and came back with glasses, and filled them from a jug of something cold, one by one, and put one in front of every place, including the stool that was clearly going to be the small one's. Then he stood at the end of the table and looked at all of them on his floor.
 
@@ -55,7 +55,7 @@ Thea had lifted her head at last. She'd been sitting on the floor with her back 
 
 "It's okay," said his stepmum again, and something in her face moved, very slightly, at the corner of her mouth, and she went back into the kitchen.
 
-Thea took them off, one and then the other, standing on one foot by the dining table, and carried them down the hall to the step, and came back in her socks, and sat down next to Chi without looking at anyone.
+Thea took them off, one and then the other, standing on one foot by the dining table, and carried them out to the rack by the front door, and came back in her socks, and sat down next to Chi without looking at anyone.
 
 Then him.
 
@@ -73,7 +73,7 @@ Alea looked at it. Then at his stepmum. Then at him.
 
 They ate.
 
-It was the strangest meal Chi had ever had, and she'd eaten eel in a reed house with a woman who could hold her breath for an hour, and stew with an old woman in a valley at the end of the world. The front room's light was yellow and ordinary. The fan went round upstairs. There was a calendar on the wall from a shop, and a clock that was very slightly fast, and a framed photo on the cabinet of a much younger him in a school uniform. The rice was hot and the fish was good and the egg was so good that Xola made a sound when she tasted it, and his stepmum heard it, and looked quietly pleased.
+It was the strangest meal Chi had ever had, and she'd eaten eel in a reed house with a woman who could hold her breath for an hour, and stew with an old woman in a valley at the end of the world. The front room's light was yellow and ordinary. Through the gap, the fan went round. There was a calendar on the wall from a shop, and a clock that was very slightly fast, and a framed photo on the cabinet of a much younger him in a school uniform. The rice was hot and the fish was good and the egg was so good that Xola made a sound when she tasted it, and his stepmum heard it, and looked quietly pleased.
 
 Nobody talked much. That was the strange part. Four hundred days, and two years, and a whole tower, and there should have been everything to say, and instead there was the sound of spoons, and somebody pouring water, and the lizards outside.
 
@@ -149,7 +149,7 @@ Xola put both hands over her face. Ice looked at his rice. Higu, very quietly, w
 
 Phones started going at about half past nine.
 
-Xola's first. It buzzed on the table next to Squiddles, and she looked at it and went pink and got up and took it to the foot of the stairs, and Chi could hear every word, because the stairs were six steps away and Xola had never in her life spoken quietly.
+Xola's first. It buzzed on the table next to Squiddles, and she looked at it and went pink and got up and took it over to the gap in the wall, and Chi could hear every word, because the gap was six steps away and Xola had never in her life spoken quietly.
 
 "Hey," said Slep, small and tinny through the speaker. Calm as anything. The voice of a man reading out a weather report he was pleased with. "You okay? You went quiet in the chat."
 
@@ -169,7 +169,7 @@ Xola's first. It buzzed on the table next to Squiddles, and she looked at it and
 
 "I'll listen first," said Slep. "Then I'll decide if you hit your head."
 
-Xola laughed properly, then, and leaned against the wall by the stairs with her eyes shut, and Chi stopped listening on purpose and looked at her rice. She'd heard enough. You could tell. You could tell from three words, from *hey*, the way he said it to her. You could tell he loved her.
+Xola laughed properly, then, and leaned against the side of the gap with her eyes shut, and Chi stopped listening on purpose and looked at her rice. She'd heard enough. You could tell. You could tell from three words, from *hey*, the way he said it to her. You could tell he loved her.
 
 Chi's own phone went a minute later. A message. She turned it over under the edge of the table.
 
@@ -225,23 +225,23 @@ Alea had stopped licking her hand. She was looking at the page. Chi didn't know 
 
 At ten his dad got blankets down from somewhere and laid them out on the front-room floor without being asked, two thick ones and a pile of pillows and a rolled mat, and said, to Chi, because Chi was nearest, "Plenty of room," in a voice that meant the guesthouse could wait. Then he went into the kitchen and set the fallen chair back on its legs, and squared it at the table, and came back and turned off the big light so only the lamp was on.
 
-At some point Thea went upstairs.
+At some point Thea went through the gap.
 
-Chi didn't see her go. She looked round from helping Xola shake out a blanket and the chair beside the end of the table was empty, and there were footsteps on the stairs, slow ones, and then a door, and then nothing but the fan.
+Chi didn't see her go. She looked round from helping Xola shake out a blanket and the chair beside the end of the table was empty, and there were footsteps on the far side of the wall, slow ones, and then a door, and then nothing but the fan.
 
 Ice was looking at the ceiling.
 
-Chi went out onto the porch.
+Chi went out into the corridor.
 
-She didn't decide to. It was the old pull: the door, the way in, something to sit in front of. She opened the front door and went out and sat down on the step among the shoes, in the warm dark, with the porch light on and moths going round it, and the lizards on the wall going *chk-chk-chk*, and the street quiet and orange under its lamps. A motorbike went past at the end of the road and faded. Somebody's television, two houses down. Somebody laughing.
+She didn't decide to. It was the old pull: the door, the way in, something to sit in front of. She opened the front door and went out and sat down on the floor beside it, among the shoes on the rack, with the corridor light on and a moth going round it, and a lizard high on the wall going *chk-chk-chk*. At the far end of the corridor a window full of dark, and the lights of ships out on the water. Far below, a motorbike, faint, and gone. Somebody's television, two doors down. Somebody laughing.
 
-She sat with her back to the door and her face to the street, between the house and the world, the way she'd sat in a shelter on eight and a Low House and a gravel bar in a river with something coming up out of the water.
+She sat with her back to the wall by the door and her face to the lift, between the flat and the world, the way she'd sat in a shelter on eight and a Low House and a gravel bar in a river with something coming up out of the water.
 
 Nothing came. Of course it didn't.
 
 The door opened behind her. She knew who it was without turning. She'd known his footsteps on four hundred floors.
 
-He sat down on the step beside her. Not behind her. Beside. He'd put the peas down somewhere. His nose had stopped bleeding and gone a magnificent colour.
+He sat down on the floor beside her. Not behind her. Beside. He'd put the peas down somewhere. His nose had stopped bleeding and gone a magnificent colour.
 
 They didn't say anything for a while. It was like a night in the Low House. Back to back, except not.
 
@@ -257,7 +257,7 @@ They didn't say anything for a while. It was like a night in the Low House. Back
 
 "You went up a *tower*."
 
-"I went up a tower so I'd be in front of something." He looked at the street. "There was always something in front, up there. I always knew where to stand. It's easier." A long pause. "Down here I don't know where to stand."
+"I went up a tower so I'd be in front of something." He looked at the lift doors. "There was always something in front, up there. I always knew where to stand. It's easier." A long pause. "Down here I don't know where to stand."
 
 Chi looked at him.
 
@@ -269,13 +269,13 @@ Chi looked at him.
 
 "*Ceremonially*," said Chi.
 
-He laughed. Out loud. It went down the quiet street and came back off somebody's gate, and Chi heard it and something in her chest that had been standing up for two years, guarding a door with nothing behind it, sat down.
+He laughed. Out loud. It went down the quiet corridor and came back off the lift doors, and Chi heard it and something in her chest that had been standing up for two years, guarding a door with nothing behind it, sat down.
 
-"She's upstairs," said Chi.
+"She's through there," said Chi. "Your side."
 
 He stopped laughing.
 
-"In your room. She went up twenty minutes ago." Chi didn't look at him. She looked at the moths going round the porch light. "She hasn't come down."
+"In your room. She went through twenty minutes ago." Chi didn't look at him. She looked at the moth going round the corridor light. "She hasn't come back."
 
 He didn't say anything.
 
@@ -285,21 +285,21 @@ He didn't say anything.
 
 "I'm in front," said Chi. "Go on. Nothing's coming. I'll know if it does." She heard her own voice, rough and steady. "You can go up."
 
-He sat there for a moment longer. Then he got up off the step, and stopped at the door, with his hand on the frame, and tipped his head a little toward her, the way he did. Not round. He never looked round.
+He sat there for a moment longer. Then he got up off the floor, and stopped at the door, with his hand on the frame, and tipped his head a little toward her, the way he did. Not round. He never looked round.
 
-Then he went in. She heard him on the stairs. Slow. Then a door. Then nothing but the fan.
+Then he went in. She heard him cross the room and go through the gap. Slow. Then a door. Then nothing but the fan.
 
-Chi sat on the step.
+Chi sat by the door.
 
-She stayed between the house and the street for a while, because it was where she sat. Then, after a while, she noticed she didn't have to. She turned round on the step. Not much. Just enough to put her back against the doorframe instead of the door, side on, so that she was looking along the porch, at the shoes, at the moths, at nothing in particular. Not in front of anything.
+She stayed between the flat and the lift for a while, because it was where she sat. Then, after a while, she noticed she didn't have to. She turned round where she sat. Not much. Just enough to put her back against the doorframe instead, side on, so that she was looking along the corridor, at the shoes, at the moth, at the window full of ships, at nothing in particular. Not in front of anything.
 
 She took her phone out and read *love you* again.
 
 Behind her, through the open door, she could hear Xola talking to Squiddles in the front room, and Higu turning a page, and, very faintly, a small flat voice saying something she couldn't catch, and Xola laughing.
 
-Upstairs, the fan went round.
+Through the wall, the fan went round.
 
-Chi sat on the step in the warm dark among the shoes and let herself be just a person on a step in Malacca, with a phone in her hand and lizards on the wall and nothing at all in front of her, and found that she didn't mind.
+Chi sat on the corridor floor among the shoes and let herself be just a person by a door on the twenty-ninth floor in Malacca, with a phone in her hand and a lizard on the wall and nothing at all in front of her, and found that she didn't mind.
 
 [ Group chat · 5 members · 9:52 p.m.
 Ice: seven out of ten. for a punch

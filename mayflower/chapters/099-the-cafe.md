@@ -115,7 +115,7 @@ The Hour. The heap. The rota. *Sit. Plate. All of it*, in Xola's voice, at a tab
 
 A door in the grass that looked like the door behind her own bin bay.
 
-And him. Going first. The way he always went first. With Squiddles sitting on his head like a hat, and his shield still on his back when the rest of them had laid theirs in the grass, and his hand letting go of hers. He'd let go first. He'd never once let go first. Then his palm flat on the white door in the brick, reading the first line, the way he always did, and his head tipped a little, the way it went when his light said something. Not round. He never looked round.
+And him. Going first. The way he always went first. With Squiddles sitting on his head like a hat, and his shield still on his back when the rest of them had laid theirs in the grass, and his hand letting go of hers. He'd let go first. He'd never once let go first. Then his palm flat on the white door in the brick, reading the first line. Not looking round. He never looked round.
 
 *Don't worry. I'll be back.*
 
@@ -125,7 +125,7 @@ And he'd turned round. He'd never once turned round, on any floor, for anything,
 
 And then he'd stepped back into the light before she could say a single word.
 
-And she'd gone after him. She'd been *right behind him*. She'd gone through that door two seconds after he did with her hands empty and the answer in her mouth and her whole body sure that he'd be on the other side, and he hadn't been. There had been white, and then her own floor, her own ceiling, the fan going round, Chi's arm over her shins, and a hole the shape of a person in the middle of everything she was, and she hadn't even known it was there.
+And she'd gone after him. She'd been *right behind him*. She'd gone through that door two seconds after he did with her hands empty and the answer in her mouth and her whole body sure that he'd be on the other side, and he hadn't been. There had been white, and then her own floor, and a hole the shape of a person in the middle of everything she was, and she hadn't even known it was there.
 
 Two years.
 
@@ -153,7 +153,7 @@ The fan turned. The street went on. A man at the next table laughed at something
 
 Her voice was a mess. It was hardly a voice at all.
 
-"The last night. Dinner. Mother Linnet's pie. He rated it a *ten*." She took her hand off her mouth and stared at it, as if it had done something. "He never gives tens. He's never given anything a ten in his *life*, not even the fish on eight, he said that fish was a ten if it hadn't tried to *eat* him, and he gave Mother Linnet's pie a *ten*, and Chi *said*, and I *knew*. I *knew*, I sat there, and I thought, that's wrong, that's *wrong*, and I didn't..." It went. She shut her eyes. "I didn't say anything. I let it go. I let it go because it was the last night and I didn't want to be the one who..."
+"The last night. Dinner. Mother Linnet's pie. He rated it a *ten*." She took her hand off her mouth and stared at it, as if it had done something. "He never gives tens. He's never given anything a ten in his *life*, and he gave Mother Linnet's pie a *ten*, and I *knew*. I *knew*, I sat there, and I thought, that's wrong, that's *wrong*, and I didn't..." It went. She shut her eyes. "I didn't say anything. I let it go. I let it go because it was the last night and I didn't want to be the one who..."
 
 "He took Squiddles," said Chi.
 
@@ -167,7 +167,7 @@ Xola's eyes opened.
 
 It was the first thing she'd said. It sat on the marble between them.
 
-"He didn't go through. If he'd gone through, we'd have remembered him. Two years ago. On my floor. We'd have woken up and known him, because he'd have been *here*, below, and we'd have known him from before. From the calls. From the game." She heard her own voice, very level. It was the voice she used for small print. "We didn't. We didn't know him. We didn't know him for two years. So he didn't go through. He stayed."
+"He didn't go through. If he'd gone through, we'd have remembered him. Two years ago. On my floor. We'd have known him from before. From the calls." She heard her own voice, very level. It was the voice she used for small print. "We didn't. We didn't know him. We didn't know him for two years. So he didn't go through. He stayed."
 
 "The way down," said Higu. "*What the tower gave you stays here.*"
 
@@ -181,7 +181,7 @@ It was the first thing she'd said. It sat on the marble between them.
 
 *It's right.*
 
-Mother Linnet's table, the pot ticking on the fire, Higu's sums. *Is the sum right?* And a pause, the length of a step off a ledge, and then, in his ordinary voice, *it's right*. And Xola, *all five? You too, Ice, I swear to God*, and him: *all five*. He hadn't been looking at the sum when he said it. He'd been looking at her. And she'd put her hand on the table, palm up, and he'd put his in it, and she'd believed him. He'd never once lied to her. Not once, not since a bakery on seven when he'd turned his whole life round in the air so she could read it.
+Mother Linnet's table, the pot ticking on the fire, Higu's sums. *Is the sum right?* And a pause, the length of a step off a ledge, and then, in his ordinary voice, *it's right*. And Xola, *all five?*, and him: *all five*. He hadn't been looking at the sum when he said it. He'd been looking at her. And she'd put her hand on the table, palm up, and he'd put his in it, and she'd believed him. He'd never once lied to her.
 
 And she'd read the small print under his light herself, in the grass, out loud. *Support · stays.* The same as theirs. She'd read it and gone on to the next one.
 
@@ -199,7 +199,7 @@ She hadn't even thought.
 
 They looked at her.
 
-Higu had her pen in her hand. She wasn't writing with it. She was holding it the way she held an arrow on the string, not drawn, waiting. "We didn't remember him because he was still in. Up there. That was the record. The price was that nobody below would know him, and we were below, so we didn't. That's why it matched." She looked at the word in the corner of the page. "And now we do. Now we remember. All of it." She looked up. "So it's not the price any more. So it's *paid*. So he's..."
+Higu had her pen in her hand, not writing. "We didn't remember him because he was still in. Up there. That was the record. The price was that nobody below would know him, and we were below, so we didn't. That's why it matched." She looked at the word in the corner of the page. "And now we do. Now we remember. All of it." She looked up. "So it's not the price any more. So it's *paid*. So he's..."
 
 She stopped. Thea watched the sum go together behind her eyes, the way it always had, with a click.
 
@@ -209,11 +209,11 @@ Xola made a sound into her hands.
 
 "He's home," said Thea.
 
-She didn't know how she knew. She just did, the way she'd known which way he'd go round a round town. If they remembered, the record was returned. If the record was returned, the climb was over. And if the climb was over he wasn't up there any more. He was down. He was below. He was somewhere on the same clock as her for the first time in two years.
+She just knew, the way she'd known which way he'd go round a round town. If they remembered, the record was returned. If the record was returned, the climb was over. And if the climb was over he wasn't up there any more. He was down. He was below. He was somewhere on the same clock as her for the first time in two years.
 
 He was *home*.
 
-And something came up through Thea from the soles of her feet like water up a cracked pot, and it wasn't grief and it wasn't relief, though both of those were in it, somewhere at the bottom. It was bigger than either of them. It was hot and white and it filled her right up to the top of her head, and she recognised it, eventually, from very far away, the way you recognise your own handwriting.
+And something came up through Thea from the soles of her feet like water up a cracked pot, and it wasn't grief and it wasn't relief, though both of those were in it, somewhere at the bottom. It was bigger than either of them. It was hot and white and it filled her to the top of her head, and she recognised it the way you recognise your own handwriting.
 
 She was angry.
 
@@ -227,13 +227,13 @@ It hit the old tiles with a crack that turned every head in the front room. Thea
 
 Two years of waking up at four in the morning and not knowing why.
 
-Two years of reading the backs of jars to whoever couldn't sleep and staying on the call, and staying on, and staying on, because she couldn't stand to be the one who left. Of a draught at the back of her neck in every warm room. Of a screenshot from a stupid walking game, the island at sunset, four little figures standing slightly too far apart round a gap where nobody was, in a folder she'd called *beach* and opened a hundred times. Of sitting on her own in a voice channel called *the lobby* at midnight, one circle, saying *night* into it and waiting. Of a voice she could almost hear, three hours behind her, saying nothing at all.
+Two years of reading the backs of jars to whoever couldn't sleep and staying on the call, and staying on, and staying on, because she couldn't stand to be the one who left. Of a screenshot from a stupid walking game, the island at sunset, four little figures standing slightly too far apart round a gap where nobody was, in a folder she'd called *beach* and opened a hundred times. Of sitting on her own in a voice channel called *the lobby* at midnight, waiting.
 
 Two men, in two years, who were nice. Kind, and funny, and they'd listened. Nice the way a hotel room is nice. She'd turned her head at her own door so the second one's kiss landed on her cheek, and gone in, and lain on her floor with the fan going round and thought, *that's not it*, and not known what *it* was. And then nobody, because there didn't seem to be any point.
 
 She knew now.
 
-It was him. It had always been him. It had been him on the calls when she was nineteen and it had been him on a floor of black glass and it had been him every single night since, palm to palm, a hand's width, a hand's width, never closed, and she'd sat on his chest in a bell chamber while Xola told him he didn't get to decide things for people, and he'd said *okay*. He'd *said*. *You don't get to decide for people*. Number two. And she'd been going to tell him. At home. Properly. With her real voice.
+It was him. It had always been him. It had been him on the calls and on a floor of black glass and every single night since, palm to palm, a hand's width, never closed, and she'd sat on his chest in a bell chamber while Xola told him he didn't get to decide things for people, and he'd said *okay*. He'd *said*. *You don't get to decide for people*. Number two. And she'd been going to tell him. At home. Properly. With her real voice.
 
 And he'd sat at an old woman's table and said *it's right* and decided for all four of them. And then he'd gone first, the way he always went first, so that they'd follow him, so that they'd follow him *home*, and he'd *let them*.
 
@@ -269,9 +269,9 @@ Then she put her phone in her pocket and said, "Okay. Where."
 
 The trouble was that none of them knew.
 
-They knew *Malacca*. They'd always known Malacca: it had been in Thea's DMs since the first night, *nine was his nine*, Malacca's and Singapore's and Perth's on the same clock. Thea had it open now, the old thread, back where it had always been, as if nobody had ever touched it. *hey. you free tonight? like 9.* *i bought big walk.* *humor me.* Above it, years of her, sending clips. *you alive?* Under it, nothing. Two years of nothing, and before that, a week of a walking game, and before that, four years of calls at midnight where he'd told her everything about himself except where he lived.
+They knew *Malacca*. They'd always known Malacca: it had been in Thea's DMs since the first night, *nine was his nine*, Malacca's and Singapore's and Perth's on the same clock. Thea had the old thread open now, back where it had always been. *hey. you free tonight? like 9.* *humor me.* Four years of calls at midnight where he'd told her everything about himself except where he lived.
 
-She'd never asked. It was the first thing on the list. She'd written it on the seventh night without him, in the dark with a map of Malacca glowing, *things I never asked*, and it had closed up behind him like water until there was nothing on the page but the heading; she'd kept the page anyway for two years without knowing why. Now it was all back, every line, in her own small hand. *Where you live. What your door looks like. Why you stopped calling. If you were okay.*
+She'd never asked. It was the first thing on the list. She'd written it on the seventh night without him, *things I never asked*, and it had closed up behind him like water until there was nothing on the page but the heading. Now it was all back, every line, in her own small hand. *Where you live. What your door looks like. Why you stopped calling. If you were okay.*
 
 *Where you live.* Because he'd always been there. Because you didn't ask for the address of somebody who was always on the other end of the line.
 
@@ -287,7 +287,7 @@ She called him.
 
 It was ten to ten in Melbourne. He picked up on the second ring, and before she'd said anything at all, he said, in a voice she'd never heard him use, high and frightened and very young:
 
-"*Thea*. Thea, I was just going to... I just... I was making *toast*, Thea, I was standing in my kitchen making toast, and I..." He stopped. She heard him breathe. "Ice. I remembered Ice. I've got a best friend. I've *had* a best friend, the whole time, for about ten *years*, and I forgot him. How did I forget him? How did I..." His voice went. "He's been gone, hasn't he. Three years. He's been gone three years and I didn't even *notice*..."
+"*Thea*. Thea, I was just going to... I just... I was making *toast*, Thea, I was standing in my kitchen making toast, and I..." He stopped. She heard him breathe. "Ice. I remembered Ice. I've got a best friend. I've *had* a best friend, the whole time, and I forgot him. How did I forget him? How did I..." His voice went. "He's been gone, hasn't he. Three years. He's been gone three years and I didn't even *notice*..."
 
 "Gabe."
 
@@ -299,7 +299,7 @@ There was a silence.
 
 "What?"
 
-"His house. In Malacca. You know it. Where does he live."
+"Where he lives. In Malacca. You know it. Where does he live."
 
 "I..." She could hear him moving. A cupboard. A chair. "It's... I sent him a thing. One year. For his birthday. A stupid thing. It's in my... hang on." The sound of a phone being taken away from an ear. A long pause. Then, very quietly: "It's in my phone. It's in my contacts. It wasn't in my phone this morning, Thea. I know it wasn't. I'd have seen. It's just... *there*."
 
@@ -331,17 +331,49 @@ It should have taken fifteen. The night market had swallowed the old town, and t
 
 Thea sat in the front and didn't say a word. Behind her Xola cried steadily, the way rain came on seven when Merle said it would. Chi's knee went up and down as if she were already running. Higu had her planner open in the dark. Nobody talked. They typed instead, three people a foot behind her who couldn't say any of it out loud.
 
-Then over the river and out among houses. Low walls, grille gates, porch lights, motorbikes under carports. Somebody's dinner through an open window, and a television, and the small dry chirping of lizards on a wall.
+Then over the river and out along the coast road, where the towers were. Tall blocks with their windows lit in rows, and the sea somewhere behind them in the dark, and palm trees along the road with lights wound round their trunks.
 
 "This one," said the driver.
 
 Thea was out before the car had stopped.
 
-It was an ordinary house. That was the first thing. She didn't know what she'd expected: a tower, a door with light coming out of it, a flower. It was a terrace house in a row of terrace houses, with a low gate and a little porch and a light on over the door, and a pair of slippers and some shoes lined up neatly on the step, and a potted plant that somebody watered. There was a window upstairs with the curtain drawn and a light behind it. A ceiling fan, turning. She could see it through the gap.
+It was an ordinary building. That was the first thing. She didn't know what she'd expected: a tower, a door with light coming out of it, a flower. It was a block of flats, tall and pale, thirty-odd floors of balconies with washing on some of them and plants on others, and a guardhouse at the gate with a barrier and a man in a uniform at a little desk.
 
-His room. She knew it the way she'd known the bell frame. *The fan going round and the Saturday-morning noise of Malacca coming in through the window.*
+She went straight at the guardhouse with a speech ready and no plan at all.
 
-She put her hand on the gate.
+The guard looked up at the four of them. At Thea first, with her face, and then at the other three behind her.
+
+"Four?" he said.
+
+Thea stopped.
+
+"Four girls," said the guard, as if checking a list. He reached under the desk and the barrier went up. "Twenty-nine. They're expecting you."
+
+Nobody moved.
+
+"*Expecting*..." said Xola.
+
+"His dad rang down." The guard shrugged, the way you'd shrug at something that was none of your business and interesting anyway. "Half an hour ago. Said four girls would come tonight, and to let them up. Lift's on the left."
+
+Thea didn't say anything. She walked past the barrier and across the lobby and pressed the button for the lift, and they got in, all four of them, and the doors shut.
+
+She watched the numbers.
+
+Ten. Eleven. Twelve. Higu, beside her, was watching them too, and Thea could see her counting under her breath, the way she'd counted every stair on every floor. Twenty. Twenty-five. Twenty-eight.
+
+The lift slowed.
+
+*Twenty-nine.*
+
+One under thirty.
+
+Thea heard Higu stop counting. She heard Chi breathe in, hard, through her nose. Behind her, Xola made a small sound and put her hand over her mouth. Nobody said it. Nobody had to.
+
+The doors opened on a corridor. Quiet, cool, with a window at the far end full of dark sky and the lights of ships out on the water. A row of front doors down one side, each with its own rack of shoes outside it and its own doormat.
+
+She knew which one before she got to it. Slippers and shoes lined up neatly on the rack, and a potted plant by the doormat that somebody watered, and a light on over the door. And through the door, faint, from somewhere inside, a ceiling fan, turning. She could hear it. Click, at the top of every turn.
+
+His fan. She knew it the way she'd known the bell frame. *The fan going round and the Saturday-morning noise of Malacca coming in through the window.*
 
 Chi stepped up beside her. Not behind. Beside, and then half a step in front, the way she did at every door: chin up, shoulders square, between Thea and whatever might be waiting on the other side.
 
@@ -353,13 +385,13 @@ She looked at Thea. Thea didn't look back at her. She looked at the door.
 
 "Not this one," said Thea.
 
-And after a moment Chi stepped back. Not far. Just enough. Thea felt her there, at her shoulder, the way she'd felt a red thread on a hundred floors, and then Xola behind Chi, and Higu last, closing the gate behind them so it wouldn't bang, because Higu always closed gates.
+And after a moment Chi stepped back. Not far. Just enough. Thea felt her there, at her shoulder, the way she'd felt a red thread on a hundred floors, and then Xola behind Chi, and Higu last, holding the lift door so it wouldn't slam, because Higu always held doors.
 
-Thea went up the path. Two steps. The porch. The light. The shoes on the step.
+Thea went up to it. The doormat. The light. The shoes on the rack.
 
 She didn't take hers off.
 
-She put her finger on the bell and pressed it, hard, and held it, and somewhere inside the house it rang, and somebody said something, and a chair scraped, and there were footsteps, light and quick, coming down a hall.
+She put her finger on the bell and pressed it, hard, and held it, and somewhere inside it rang, and somebody said something, and a chair scraped, and there were footsteps, light and quick, coming across a floor.
 
 The lock turned.
 
