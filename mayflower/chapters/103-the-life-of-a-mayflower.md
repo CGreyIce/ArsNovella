@@ -69,7 +69,7 @@ It didn't matter. It had never mattered. She'd have known him at the bottom of t
 
 He stopped.
 
-"Don't *hi* me. Not tonight. You've used it." She heard her own voice, low and clear. She hadn't shouted at him on four or on eight or on thirty, and she wasn't going to start now, because she knew, the way she knew small print, that this was worse. "Sit down."
+"You don't get to *hi* me. You didn't get to at the door, and you don't get to now." She heard her own voice, low and clear. She hadn't shouted at him on four or on eight or on thirty, and she wasn't going to start now, because she knew, the way she knew small print, that this was worse. "Sit down."
 
 He came in and sat on the floor across from her, with his back against the desk, under the note. A hand's width further off than he needed to.
 

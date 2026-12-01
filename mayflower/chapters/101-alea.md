@@ -33,9 +33,15 @@ It was that person. Older. Not thin. Not burned brown from a white sun, not pres
 
 It didn't matter. Xola watched it not matter. Thea had never seen that face and she'd have known him with a bag over his head, in the dark, at the bottom of the sea.
 
-He saw her coming. Xola saw him see her. Something went over his face, something enormous and frightened and so glad it hurt to look at, and he opened his mouth, and he said it. Of course he said it.
+He saw her coming. Xola saw him see her. Something went over his face, something enormous and frightened and so glad it hurt to look at.
 
-"Hi," he said.
+And then he went back.
+
+Xola had never seen him do it. Not once, in four hundred days. Not on a stair, not in a fight, not with a serpent coming down a waterfall at him. He went forward, always, everywhere, because going back was the one thing that knocked him down. But there was nothing here to knock him down any more. There was just a man in a kitchen doorway, and his heel went back over the step behind him, and his shoulders came in, and his hands came up with the tea towel still in them, the way you'd lift a shield that wasn't there.
+
+He opened his mouth.
+
+He didn't get anything out of it. Thea had said in the café she wouldn't give him one single second, and she didn't.
 
 Thea hit him.
 
@@ -195,7 +201,7 @@ Not hard. Then harder.
 
 "*Ice coob*," said Xola. "You *stupid*... you stupid, *stupid*... ICE *COOB*..."
 
-"Hi, Xola."
+"Hi, Xola." It came out thick, through the blood. It was the first thing he'd managed to say since they came in.
 
 "Don't *hi* me. Don't you *dare* hi me. You don't get to hi *anybody*." She was crying so hard she could barely see him. "You decided. You *decided*. That was number *two*. *You don't get to decide for people*. I said it on a floor with Thea sitting on you, and you said *okay*, you *said*..."
 
