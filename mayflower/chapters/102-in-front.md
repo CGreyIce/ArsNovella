@@ -117,6 +117,14 @@ Nobody said anything. His dad looked at the kitchen door. Then he reached over, 
 
 "*Seven*," said Alea again, to him, quieter.
 
+When his stepmum came back from the kitchen, with her face washed, she had a small bowl of cut mango nobody had asked for. She didn't put it in the middle of the table, where everybody could reach it. She put it down in front of Alea. Then, on her way past, she put her hand on top of the girl's black hair, between the ears, and left it there for a second, the way you'd feel a child's forehead for a temperature.
+
+"Eat, girl," she said.
+
+Alea's ears went flat under the hand. Then, slowly, they came up again round it.
+
+Chi knew that hand. Everybody knew that hand, from somewhere. It was a grandmother's.
+
 Xola had been watching her the whole meal. Chi had seen it: Xola eating, and looking, and eating, and looking, the way she'd looked at a light on a shelf in a tree in the middle of the night. Now she put her spoon down and leaned across the corner of the table.
 
 "Can I ask you something?" said Xola.

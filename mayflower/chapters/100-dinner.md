@@ -193,6 +193,20 @@ His stepmum looked at her. "Seven what?"
 
 His stepmum looked at Alea for a moment longer. Then she got up and fried her another egg.
 
+He watched Alea start on it, in the same small exact pieces, and he thought about the word. He'd thought about it on a lot of stairs. He'd never said it out loud, because there'd never been anybody to say it to except her, and she already knew.
+
+"She's basically my daughter," he said. "I don't know how else to put it. I'm all she's got. And I'm not leaving her anywhere. Not ever."
+
+His stepmum put the spatula down.
+
+"Then I'm a grandmother," she said, the way you'd say what day it was. She looked at the small black-haired girl at her table, ears and tail and all, and something in her face settled, the way a thing settles when it's found where it goes. "Eat, girl. Eat."
+
+"Grandfather," said his dad, quietly, to his bowl, as though he were trying the word for size. It seemed to fit. He went back to his fish.
+
+Alea's ears had both turned toward Ice. She looked at him for a long moment with her white-glint eyes.
+
+"*Daughter*," she said, the way she used to say a number she'd checked twice. Then she went back to her egg.
+
 "Nine," said Ice, when his bowl was empty. He couldn't help it. It was what he did now. "For the fish."
 
 "Nine," said his stepmum. "Out of what?"
