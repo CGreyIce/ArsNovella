@@ -13,6 +13,9 @@ The Life of a Mayflower (mayflower/ -> docs/mayflower/) is Voyager's split-off. 
 "Tower climbing" tag opens a code box that takes a phrase (checked by hash in reader.js), and
 the Mayflower page's own "Tower climbing" tag links back. Set ARS_MAYFLOWER=0 to build without it.
 
+Gone Ahead (gone/ -> docs/gone/) is reached by a small "read" link in the bottom-right corner
+of the Fisherman page's footer; its own "Isekai" tag links back. Set ARS_GONE=0 to build without it.
+
 A fourth, private shelf is sealed: sealed/ holds only AES-GCM ciphertext (made outside this
 repo by bpl-novel/tools/seal.py) and builds to docs/summit/, a lock page that decrypts in the
 browser with a passphrase. The Fisherman page's "by CGreyIce" byline is the door.
@@ -47,6 +50,7 @@ SITE = "https://cgreyice.github.io/ArsNovella/"
 OUT = Path(os.environ["ARS_OUT"]) if os.environ.get("ARS_OUT") else ROOT / "docs"
 ELSEWHERE_ON = os.environ.get("ARS_ELSEWHERE", "1") == "1"
 MAYFLOWER_ON = os.environ.get("ARS_MAYFLOWER", "1") == "1"
+GONE_ON = os.environ.get("ARS_GONE", "1") == "1"
 SEALED = Path(os.environ["ARS_SEALED"]) if os.environ.get("ARS_SEALED") else ROOT / "sealed"
 SUMMIT_ON = (SEALED / "shelf.json").exists()
 FONTS = ("https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400"
@@ -452,7 +456,7 @@ def series_page(novel, chapters, cfg):
     <h2>Chapters</h2>
     {lists}
   </section>
-  <footer class="foot"><p>{foot}</p></footer>
+  <footer class="foot"><p>{foot}</p>{f'<a class="corner-link" href="{esc(cfg["corner"])}">read</a>' if cfg.get("corner") else ""}</footer>
 </main>
 {settings_drawer()}
 </body>
@@ -560,6 +564,46 @@ def mayflower_cover():
 </svg>"""
 
 
+def gone_cover():
+    """Drawn cover for Gone Ahead: dawn over a high pasture, a walled town small on its bluff
+    below, and one hooded figure with a bow far up the track, walking away. A single green
+    leaf is falling in the foreground."""
+    stars = "".join(f'<circle cx="{x}" cy="{y}" r="{r}"/>' for x, y, r in
+                    ((28, 34, 1), (66, 76, 0.8), (112, 24, 1.1), (178, 46, 0.8), (232, 30, 1), (276, 70, 0.8),
+                     (40, 128, 0.7), (150, 96, 0.7), (206, 120, 0.6)))
+    return f"""<svg class="cover-art" viewBox="0 0 300 420" role="img" aria-label="Cover: dawn over a high pasture, a small walled town on a bluff below, and a hooded figure with a bow walking away up the track, with one green leaf falling">
+  <defs>
+    <linearGradient id="gsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1720"/><stop offset=".3" stop-color="#22404f"/><stop offset=".46" stop-color="#8f7c74"/><stop offset=".56" stop-color="#e2b88e"/><stop offset="1" stop-color="#f0d3a8"/></linearGradient>
+    <radialGradient id="gsun"><stop offset="0" stop-color="#fff1d6" stop-opacity=".85"/><stop offset="1" stop-color="#fff1d6" stop-opacity="0"/></radialGradient>
+    <linearGradient id="gpath" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#d8c79c" stop-opacity=".55"/><stop offset="1" stop-color="#d8c79c" stop-opacity=".15"/></linearGradient>
+  </defs>
+  <rect width="300" height="420" fill="url(#gsky)"/>
+  <g fill="#eef3f6" opacity=".55">{stars}</g>
+  <circle cx="258" cy="214" r="90" fill="url(#gsun)"/>
+  <path d="M0 262 C 50 244, 110 252, 160 236 S 250 214, 300 222 V420 H0 Z" fill="#3a5a5c" opacity=".75"/>
+  <path d="M0 300 C 18 292, 46 290, 72 298 L 84 322 H0 Z" fill="#1c3533"/>
+  <g fill="#122523">
+    <rect x="8" y="282" width="58" height="14"/><rect x="40" y="270" width="9" height="26"/><rect x="14" y="276" width="7" height="20"/>
+    <path d="M8 282 h4 v-3 h4 v3 h4 v-3 h4 v3 h4 v-3 h4 v3 h4 v-3 h4 v3 h4 v-3 h4 v3 h4 v-3 h4 v3 h4 v-3 h4 v3"/>
+  </g>
+  <path d="M0 340 C 70 318, 150 286, 206 238 S 276 188, 300 184 V420 H0 Z" fill="#1d3a32"/>
+  <path d="M120 420 C 134 388, 128 352, 158 316 S 196 250, 214 214" stroke="url(#gpath)" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <g fill="#0a1513" stroke="#0a1513" stroke-linecap="round">
+    <path d="M208 194 l-5 -11 M210.5 192.5 l-3.5 -12" stroke-width="1.3" fill="none"/>
+    <path d="M214 181 l-5 8 c-2 3 -3 6 -3 9 l-5 18 h26 l-5 -18 c0 -3 -1 -6 -3 -9 z" stroke="none"/>
+    <path d="M209.5 216 l-2 8 M218.5 216 l2.5 7" stroke-width="2.6" fill="none"/>
+    <path d="M221 178 q 13 19 2 40" stroke-width="1.6" fill="none"/>
+  </g>
+  <path d="M0 352 C 90 338, 200 346, 300 332 V420 H0 Z" fill="#0d1d19"/>
+  <g transform="translate(78 330) rotate(-28)">
+    <path d="M0 -11 C 7 -5, 7 5, 0 11 C -7 5, -7 -5, 0 -11 Z" fill="#7fd36e"/>
+    <path d="M0 -10 V 13" stroke="#3f8a3a" stroke-width="1"/>
+  </g>
+  <text x="150" y="384" text-anchor="middle" fill="#eef3f6" font-family="Lora, Georgia, serif" font-size="30" letter-spacing="4">GONE AHEAD</text>
+  <text x="150" y="408" text-anchor="middle" fill="#6fe0d4" font-family="Inter, sans-serif" font-size="11" letter-spacing="4">CGREYICE</text>
+</svg>"""
+
+
 FISHERMAN = {"key": "", "dir": ROOT, "out": "", "comments": "", "cover": cover_html,
              "tag_links": {"Isekai": ("secret", "voyager/")}}
 VOYAGER = {"key": "voyager", "dir": ROOT / "voyager", "out": "voyager/", "comments": "voyager_comments",
@@ -572,7 +616,12 @@ if ELSEWHERE_ON:
     VOYAGER["tag_links"]["Slow reveal"] = ("signin", "../elsewhere/")
 if MAYFLOWER_ON:
     VOYAGER["tag_links"]["Tower climbing"] = ("phrase", "../mayflower/")
-NOVELS = (FISHERMAN, VOYAGER) + ((ELSEWHERE,) if ELSEWHERE_ON else ()) + ((MAYFLOWER,) if MAYFLOWER_ON else ())
+GONE = {"key": "gone", "dir": ROOT / "gone", "out": "gone/", "comments": "gone_comments",
+        "cover": gone_cover, "tag_links": {"Isekai": ("link", "../")}}
+if GONE_ON:
+    FISHERMAN["corner"] = "gone/"
+NOVELS = ((FISHERMAN, VOYAGER) + ((ELSEWHERE,) if ELSEWHERE_ON else ()) + ((MAYFLOWER,) if MAYFLOWER_ON else ())
+          + ((GONE,) if GONE_ON else ()))
 SUMMIT = {"key": "summit", "comments": ""}
 if SUMMIT_ON:
     FISHERMAN["door"] = "summit/"

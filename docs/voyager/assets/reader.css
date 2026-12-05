@@ -159,6 +159,9 @@ kbd { padding: 1px 6px; border: 1px solid var(--border); border-bottom-width: 2p
 .c-title { font-weight: 500; }
 .c-meta { font-size: 13px; color: var(--muted); white-space: nowrap; }
 .foot { margin-top: 40px; font-size: 13px; color: var(--muted); }
+.foot:has(.corner-link) { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
+.corner-link { color: var(--muted); font-size: 12px; text-decoration: none; opacity: .7; }
+.corner-link:hover, .corner-link:focus-visible { opacity: 1; text-decoration: underline; }
 @media (max-width: 700px) {
   .series-wrap { padding-top: 20px; }
   .hero { grid-template-columns: 1fr; gap: 20px; }

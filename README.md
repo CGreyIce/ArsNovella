@@ -16,6 +16,8 @@
 
 ***The Life of a Mayflower*** lives in `mayflower/` and builds to `docs/mayflower/`. It's Voyager's split-off: on the Voyager page the **Tower climbing** tag opens a code box that takes a phrase (checked against a SHA-256 hash in `reader.js`; case and extra spaces don't matter), and the Mayflower page's own **Tower climbing** tag links back to Voyager. Its progress and comments are separate (`arsnovella.progress.mayflower`, `mayflower_comments`). Add its chapters under `mayflower/chapters/`. Set `ARS_MAYFLOWER=0` to build without it.
 
+***Gone Ahead*** lives in `gone/` and builds to `docs/gone/`. The Fisherman page's footer has a small **read** link in its bottom-right corner that goes there, and the Gone Ahead page's **Isekai** tag links back. Its progress and comments are separate (`arsnovella.progress.gone`, `gone_comments`). Add its chapters under `gone/chapters/`. Set `ARS_GONE=0` to build without it. Its bible stays outside this repo in `gone-ahead-novel/`.
+
 ## The sealed shelf (private)
 
 The BPL novel is encrypted, not just hidden. Its chapters live outside this repo in `bpl-novel/chapters/` (same front matter as above). `python bpl-novel/tools/seal.py` encrypts them with AES-GCM (key from the passphrase in `bpl-novel/local/passphrase.txt` via PBKDF2-SHA256, 600,000 rounds) into `sealed/`, which holds only ciphertext plus the public salt. `build.py` turns `sealed/` into `docs/summit/`: a lock page where `src/shelf.js` decrypts the book in the browser. The passphrase never leaves the browser; "Remember on this device" keeps the derived key, and **Lock** forgets it.
@@ -51,6 +53,6 @@ Firestore needs this block in its rules (Firebase console → Firestore Database
     }
 ```
 
-The hidden novels' comments go to `voyager_comments/{chapter}/items/{id}`, `elsewhere_comments/{chapter}/items/{id}` and `mayflower_comments/{chapter}/items/{id}`, and each needs its own identical block with `arsnovella_comments` changed to that name.
+The hidden novels' comments go to `voyager_comments/{chapter}/items/{id}`, `elsewhere_comments/{chapter}/items/{id}`, `mayflower_comments/{chapter}/items/{id}` and `gone_comments/{chapter}/items/{id}`, and each needs its own identical block with `arsnovella_comments` changed to that name.
 
 Nobody can edit or delete comments from the site. To remove one, delete it in the Firebase console under `arsnovella_comments → <chapter> → items`.
