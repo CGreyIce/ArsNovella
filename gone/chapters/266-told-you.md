@@ -15,7 +15,7 @@ From Bettany that was a speech.
 
 Then the inn. Gabe pushed the door open with his shoulder and the warm came out at him all at once: wet wool, woodsmoke, stew, too many people in too small a room, and every one of them looking up.
 
-Heavy had the hearth corner, the way they always did between contracts. Salty with his greatsword across his knees and the whetstone stopped mid-stroke, Wendy against his shoulder with an arrow half-wrapped. Bee and Tiger with cards between them, Tiger losing. Two Pollen Puffs asleep on Aleaka's feet and Biscuit asleep on the Puffs. Kei with her snake round her shoulders, both of them looking as if the weather was a personal insult. Hako, Winter. Niko leaning forward over the table with his book shut for once. And Yan by the cold window, Suzu round his neck, turning his head a fraction and no more.
+Heavy had the hearth corner, the way they always did between contracts. Salty with his greatsword across his knees and the whetstone stopped mid-stroke, Wendy against his shoulder with an arrow half-wrapped. Bee and Tiger with cards between them, Tiger losing. Two Pollen Puffs asleep on Aleaka's feet and Biscuit asleep on the Puffs. Kei with his snake round his shoulders, both of them looking as if the weather was a personal insult. Hako, Winter. Niko leaning forward over the table with his book shut for once. And Yan by the cold window, Suzu round his neck, turning his head a fraction and no more.
 
 Team 4 at the next table. Hana and Milli side by side, Jared taking up most of a bench, Ina with a candle stub in front of him, Newish with her wooden spoon.
 
